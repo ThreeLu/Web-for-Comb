@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-20T10:13:56+00:00",
-  "total_days": 122,
-  "total_matched": 1306,
+  "generated": "2026-11-23T10:58:11+00:00",
+  "total_days": 123,
+  "total_matched": 1322,
   "daily": [
     {
       "date": "2026-06-02",
@@ -612,12 +612,17 @@
       "date": "2026-11-20",
       "matched": 18,
       "fetched": 80
+    },
+    {
+      "date": "2026-11-23",
+      "matched": 16,
+      "fetched": 63
     }
   ],
   "keywords": [
     [
       "threshold",
-      305
+      311
     ],
     [
       "chromatic number",
@@ -625,23 +630,23 @@
     ],
     [
       "Cayley graph",
-      107
+      108
     ],
     [
       "oriented",
-      92
+      93
     ],
     [
       "extremal graph",
-      87
+      90
     ],
     [
       "Ramsey number",
-      87
+      89
     ],
     [
       "random graph",
-      77
+      79
     ],
     [
       "transversal",
@@ -676,12 +681,12 @@
       25
     ],
     [
-      "Turán problem",
+      "Hamiltonian cycle",
       25
     ],
     [
-      "Hamiltonian cycle",
-      24
+      "Turán problem",
+      25
     ],
     [
       "generalized Turán",
@@ -772,6 +777,10 @@
       4
     ],
     [
+      "graph minor",
+      4
+    ],
+    [
       "Dirac-type",
       4
     ],
@@ -781,10 +790,6 @@
     ],
     [
       "hypergraph regularity",
-      3
-    ],
-    [
-      "graph minor",
       3
     ],
     [
@@ -914,6 +919,10 @@
       2
     ],
     [
+      "Stefan Glock",
+      2
+    ],
+    [
       "Tom Kelly",
       1
     ],
@@ -935,10 +944,6 @@
     ],
     [
       "Padmini Mukkamala",
-      1
-    ],
-    [
-      "Stefan Glock",
       1
     ],
     [
