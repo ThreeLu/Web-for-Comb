@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-23T10:58:11+00:00",
-  "total_days": 123,
-  "total_matched": 1322,
+  "generated": "2026-11-24T12:44:37+00:00",
+  "total_days": 124,
+  "total_matched": 1334,
   "daily": [
     {
       "date": "2026-06-02",
@@ -617,24 +617,29 @@
       "date": "2026-11-23",
       "matched": 16,
       "fetched": 63
+    },
+    {
+      "date": "2026-11-24",
+      "matched": 12,
+      "fetched": 154
     }
   ],
   "keywords": [
     [
       "threshold",
-      311
+      313
     ],
     [
       "chromatic number",
-      167
+      168
     ],
     [
       "Cayley graph",
-      108
+      110
     ],
     [
       "oriented",
-      93
+      95
     ],
     [
       "extremal graph",
@@ -642,15 +647,15 @@
     ],
     [
       "Ramsey number",
-      89
+      90
     ],
     [
       "random graph",
-      79
+      81
     ],
     [
       "transversal",
-      61
+      62
     ],
     [
       "Turán number",
@@ -662,11 +667,11 @@
     ],
     [
       "Hamilton cycle",
-      40
+      41
     ],
     [
       "oriented graph",
-      36
+      37
     ],
     [
       "Hamiltonicity",
@@ -694,18 +699,18 @@
     ],
     [
       "list coloring",
-      16
+      17
     ],
     [
       "Ramsey theory",
       13
     ],
     [
-      "Hamilton path",
-      10
+      "hypergraph container",
+      12
     ],
     [
-      "hypergraph container",
+      "Hamilton path",
       10
     ],
     [
@@ -721,11 +726,19 @@
       8
     ],
     [
+      "hitting time",
+      8
+    ],
+    [
       "extremal combinatorics",
       8
     ],
     [
       "Lovász local lemma",
+      8
+    ],
+    [
+      "container method",
       8
     ],
     [
@@ -741,10 +754,6 @@
       7
     ],
     [
-      "hitting time",
-      7
-    ],
-    [
       "tight Hamilton cycle",
       7
     ],
@@ -757,15 +766,11 @@
       6
     ],
     [
-      "container method",
+      "Steiner triple system",
       6
     ],
     [
       "multicolour Ramsey",
-      5
-    ],
-    [
-      "Steiner triple system",
       5
     ],
     [
@@ -883,6 +888,10 @@
       3
     ],
     [
+      "Luke Postle",
+      3
+    ],
+    [
       "Nemanja Draganić",
       2
     ],
@@ -911,15 +920,15 @@
       2
     ],
     [
-      "Luke Postle",
-      2
-    ],
-    [
       "Jaehoon Kim",
       2
     ],
     [
       "Stefan Glock",
+      2
+    ],
+    [
+      "Michelle Delcourt",
       2
     ],
     [
@@ -944,10 +953,6 @@
     ],
     [
       "Padmini Mukkamala",
-      1
-    ],
-    [
-      "Michelle Delcourt",
       1
     ]
   ]

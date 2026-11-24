@@ -5,8 +5,92 @@
     <link>https://threelu.github.io/Web-for-Comb/</link>
     <description>每日匹配的组合数学与图论 arXiv 新论文（含中文 TL;DR）。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 23 Nov 2026 10:58:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 12:44:37 +0000</lastBuildDate>
     <atom:link href="https://threelu.github.io/Web-for-Comb/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Enumerative Chromatic Choosability of Complete Multipartite Graphs with Small Partite Sets</title>
+      <link>https://arxiv.org/abs/2611.28340</link>
+      <guid isPermaLink="false">arxiv:2611.28340</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了完全多部图 $K_{2*m}$ 的枚举色可选性，证明了 $K_{2*3}$ 和 $K_{2*4}$ 是弱枚举色可选的，并给出了某些完全图 join 的弱枚举色可选性结果。<br/><br/>命中: chromatic number, list coloring<br/><br/>Sarah Allred, Joseph T. Brown, Devin Dickinson, H. C. Fritz, Aiden McCain, Jeffrey A. Mudrock, Daniel Smith, Morgan Taylor, Benjamin Whatley]]></description>
+    </item>
+    <item>
+      <title>Triangle decompositions of two-dimensional simplicial complexes</title>
+      <link>https://arxiv.org/abs/2611.28360</link>
+      <guid isPermaLink="false">arxiv:2611.28360</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了二维单纯复形的分数三角形分解，证明了在最小度至少为 $(1-d_1)n$ 且最大缺失余度至多 $d_2n$ 的条件下，只要 $d_1/0.21+d_2/0.27\leq 1$，充分大的复形就存在分数三角形分解，并由此推出 Lee 的高维 Dirac 猜想的渐近形式。<br/><br/>命中: threshold, Steiner triple system, @Luke Postle, @Michelle Delcourt<br/><br/>Michelle Delcourt, Thomas Lesgourgues, Luke Postle]]></description>
+    </item>
+    <item>
+      <title>Rank-unimodality of one-descent composition ideals</title>
+      <link>https://arxiv.org/abs/2611.28619</link>
+      <guid isPermaLink="false">arxiv:2611.28619</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文证明了至多一个 descent 的 composition 以及 bitonic composition 的 principal ideal 在按部分和排序下是 rank-unimodal 的，主要工具是单调宿主上的 coupling。<br/><br/>命中: threshold<br/><br/>Yibo Zhang, Zhanhe Zhang]]></description>
+    </item>
+    <item>
+      <title>Cayley Regression for Finite Groups with a Cyclic Subgroup of Index Two</title>
+      <link>https://arxiv.org/abs/2611.28659</link>
+      <guid isPermaLink="false">arxiv:2611.28659</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文研究了有限群上的广义 Cayley 图与 Cayley 图同构的问题，完全刻画了具有指数 2 循环子群的群的 Cayley regression 性质，并给出了二面体群 $D_{2n}$ 成为 $k$-Cayley regression 的充要条件。<br/><br/>命中: Cayley graph<br/><br/>Yingbi Jiang, Pengfei Guo, Jin-Hua Xie]]></description>
+    </item>
+    <item>
+      <title>Note on polychromatic coloring of hereditary hypergraph families III</title>
+      <link>https://arxiv.org/abs/2611.28664</link>
+      <guid isPermaLink="false">arxiv:2611.28664</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文对每个整数 $h\ge 4$ 构造了满足 $m_2=h$ 且 $m_3\ge 2(h-1)+2\lfloor (h-1)/3\rfloor+1\approx \frac{8}{3}m_2$ 的 hereditary hypergraph family，改进了先前 $m_3\ge 2m_2$ 的下界，并给出了 weighted transversal problem 在 hereditary families 上的 integrality gap 界。<br/><br/>命中: transversal<br/><br/>Dömötör Pálvölgyi]]></description>
+    </item>
+    <item>
+      <title>Quadratic unitary Cayley graphs over finite commutative rings</title>
+      <link>https://arxiv.org/abs/2611.28672</link>
+      <guid isPermaLink="false">arxiv:2611.28672</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了有限交换环 $R$ 上二次酉 Cayley 图 $\operatorname{Cay}(R,T_R)$ 的谱性质，其中 $T_R=Q_R\cup(-Q_R)$ 且 $Q_R=\{u^2:u\in R^\times\}$，确定了奇数特征环和特征 2 环的所有特征值，并刻画了奇数特征环下该图为强正则 Cayley 图的条件。<br/><br/>命中: Cayley graph<br/><br/>Priya Dhankhar, Sanjay Kumar Singh]]></description>
+    </item>
+    <item>
+      <title>Improved Lower Bound on the Hadwiger-Debrunner Numbers</title>
+      <link>https://arxiv.org/abs/2611.29166</link>
+      <guid isPermaLink="false">arxiv:2611.29166</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文利用 hypergraph container method 证明了 Hadwiger-Debrunner 数 $\mathrm{HD}_d(p,q)$ 的下界 $\mathrm{HD}_d(p,q) \geq p^{\frac{q-1}{q-d}-o(1)}$，改进了此前已知的下界。<br/><br/>命中: container method, hypergraph container<br/><br/>Chaya Keller]]></description>
+    </item>
+    <item>
+      <title>An asymptotic form of Thomasse's directed path conjecture</title>
+      <link>https://arxiv.org/abs/2611.29486</link>
+      <guid isPermaLink="false">arxiv:2611.29486</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文渐近地解决了 Thomassé 有向路径猜想，证明每个最小出度为 $d$ 的 oriented graph 都包含长度至少为 $2d-O(d\log\log d/\log d)$ 的 directed path。<br/><br/>命中: oriented graph, oriented<br/><br/>Xinyao Ren, Yisai Xue, Ai Yang]]></description>
+    </item>
+    <item>
+      <title>Hypergraph Ramsey Numbers via Oriented Palette Constructions</title>
+      <link>https://arxiv.org/abs/2611.30248</link>
+      <guid isPermaLink="false">arxiv:2611.30248</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文利用 oriented palette constructions 与 hypergraph container method 给出了特殊族 $\mathcal F$ 的 $k$-图 Ramsey 数 $r_k(\mathcal F,n)$ 的下界，并由此确定了 half-graph $B^{(k)}$ 的 Ramsey 数阶为 $2^{\Theta_k(n\log n)}$，回答了 Mubayi 与 Suk 的问题。<br/><br/>命中: container method, hypergraph container, oriented, Ramsey number<br/><br/>Hanzhi Bai, Xinyu Hu, Kaidi Liu, Guanghui Wang]]></description>
+    </item>
+    <item>
+      <title>The Hamilton cycle space in the Erdős--Rényi random graph process</title>
+      <link>https://arxiv.org/abs/2611.30619</link>
+      <guid isPermaLink="false">arxiv:2611.30619</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了在 Erdős--Rényi 随机图过程 $G(n,m)$ 中，当 $n$ 为奇数且 $m\ge\tau_3$ 时，以高概率所有 Hamilton cycle 同时张成该图的 cycle space over $\Ftwo$，并且 $G(n,m)$ 是 Hamilton-connected 的。<br/><br/>命中: Hamilton cycle, random graph<br/><br/>Hao Zhang, Wensheng Sun, Panpan Cheng]]></description>
+    </item>
+    <item>
+      <title>Local Limits and Structures of Nearest-Predecessor Random Graphs</title>
+      <link>https://arxiv.org/abs/2611.29929</link>
+      <guid isPermaLink="false">arxiv:2611.29929</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了双边最近前驱随机图，证明了其局部弱收敛到无限图，并解决了Ponomarenko提出的最大度渐近问题，同时推广到K-最近前驱图。<br/><br/>命中: random graph<br/><br/>Xiaoyao Huang]]></description>
+    </item>
+    <item>
+      <title>Dimension-uniform Connectivity Laws and Hitting Times for Spherical Random Geometric Graphs</title>
+      <link>https://arxiv.org/abs/2611.30377</link>
+      <guid isPermaLink="false">arxiv:2611.30377</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文证明了球面随机几何图 $G_d(n,p)$ 在临界窗口 $np=\log n+K\log\log n+t$ 处的 $(K+1)$-顶点连通性和 $(K+1)$-边连通性概率均收敛到 $\exp(-e^{-t}/K!)$，且该极限对所有 $d=d(n)\ge3$ 一致成立。<br/><br/>命中: hitting time<br/><br/>Wentao Hu]]></description>
+    </item>
     <item>
       <title>Extremal Ky Fan $p$-$k$ norms of graphs</title>
       <link>https://arxiv.org/abs/2611.26648</link>
@@ -1315,83 +1399,6 @@
       <guid isPermaLink="false">arxiv:2611.04387</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[本文类比 Ono 关于分拆函数 $p(n)$ 的 CM trace 方法，利用 theta-lift 与模迹技术，为 Andrews 最小部分分拆函数 $spt(n)$ 建立了模 $5$、$7$、$13$ 的同余式。<br/><br/>命中: oriented<br/><br/>Ajit Singh]]></description>
-    </item>
-    <item>
-      <title>Sedentariness in Cayley graphs</title>
-      <link>https://arxiv.org/abs/2611.00567</link>
-      <guid isPermaLink="false">arxiv:2611.00567</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了 Cayley 图中的 sedentariness，即顶点在随机游走下保持不动概率的极限，并给出了其与图结构之间的关系。<br/><br/>命中: Cayley graph<br/><br/>Karen Meagher, Hermie Monterde, Tung T. Nguyen]]></description>
-    </item>
-    <item>
-      <title>On subgroup perfect codes and regular sets in generalized Cayley graphs</title>
-      <link>https://arxiv.org/abs/2611.00893</link>
-      <guid isPermaLink="false">arxiv:2611.00893</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究广义 Cayley 图中的子群完美码与正则集，给出了子群完美码存在的充要条件，并刻画了其与正则集的关系。<br/><br/>命中: Cayley graph<br/><br/>Yasamin Khaefi, Fateme Sadat Seiedali]]></description>
-    </item>
-    <item>
-      <title>Threshold existence for random NAE-$k$-SAT and random hypergraph $2$-colourability</title>
-      <link>https://arxiv.org/abs/2611.01338</link>
-      <guid isPermaLink="false">arxiv:2611.01338</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文确定了随机 NAE-$k$-SAT 与随机 $k$-一致超图 2-着色问题的精确阈值，证明了阈值存在性并给出其显式表达。<br/><br/>命中: threshold<br/><br/>Pavel Zakharov]]></description>
-    </item>
-    <item>
-      <title>Extremal permutations of $\mathbb{Z}_n$ with many good slopes and applications to quantum Latin squares</title>
-      <link>https://arxiv.org/abs/2611.01465</link>
-      <guid isPermaLink="false">arxiv:2611.01465</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了 $\mathbb{Z}_n$ 上具有大量 good slopes 的 extremal permutations，并将结果应用于 quantum Latin squares 的构造。<br/><br/>命中: Latin square<br/><br/>Dipak K. Bhunia]]></description>
-    </item>
-    <item>
-      <title>A hitting-time version of Kotzig's conjecture in random graphs</title>
-      <link>https://arxiv.org/abs/2611.02128</link>
-      <guid isPermaLink="false">arxiv:2611.02128</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了随机图 $G(n,p)$ 中关于 $k$ 个顶点不相交的 $P_3$ 的 hitting time 版本 Kotzig 猜想，即在随机图过程首次达到最小度条件时，几乎必然存在这样的因子。<br/><br/>命中: random graph, @Stefan Glock<br/><br/>Stefan Glock, Lyuben Lichev, Amedeo Sgueglia]]></description>
-    </item>
-    <item>
-      <title>Graphs versus loopless digraphs with a given degree sequence, and convergence of uniformly random graphs at every density</title>
-      <link>https://arxiv.org/abs/2611.02191</link>
-      <guid isPermaLink="false">arxiv:2611.02191</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文比较了给定度序列下简单图与无环有向图的计数，并证明了在任意密度下均匀随机图的收敛性。<br/><br/>命中: random graph<br/><br/>Behzad Mehrdad]]></description>
-    </item>
-    <item>
-      <title>Dynamics of Transversal Matroids</title>
-      <link>https://arxiv.org/abs/2611.02586</link>
-      <guid isPermaLink="false">arxiv:2611.02586</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了横截拟阵（transversal matroids）在边交换操作下的动力学行为，刻画了其基交换图的结构与连通性。<br/><br/>命中: transversal<br/><br/>Hin Lon Lao]]></description>
-    </item>
-    <item>
-      <title>Every tournament $T$ of order at least 3 admits infinitely many $T$-irregular oriented graphs</title>
-      <link>https://arxiv.org/abs/2611.02760</link>
-      <guid isPermaLink="false">arxiv:2611.02760</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了每个阶数至少为 3 的 tournament $T$ 都存在无穷多个 $T$-irregular oriented graphs，从而完全解决了关于 oriented graph 的 irregularity strength 的一个存在性问题。<br/><br/>命中: oriented graph, oriented<br/><br/>Tatiana Dovzhenok]]></description>
-    </item>
-    <item>
-      <title>Counterexamples to Relaxed Multiplication in List Coloring</title>
-      <link>https://arxiv.org/abs/2611.03151</link>
-      <guid isPermaLink="false">arxiv:2611.03151</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文构造反例，否定了 list coloring 中关于 relaxed multiplication 的一个自然猜想。<br/><br/>命中: list coloring<br/><br/>Xiaolan Hu, Jiao Li]]></description>
-    </item>
-    <item>
-      <title>An Erdős-Pach-Pollack-Tuza theorem for oriented diameter</title>
-      <link>https://arxiv.org/abs/2611.03169</link>
-      <guid isPermaLink="false">arxiv:2611.03169</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了有向图有向直径的一个 Erdős-Pach-Pollack-Tuza 型定理，给出了有向直径与顶点数、最小度之间的定量关系。<br/><br/>命中: oriented<br/><br/>Jiangdong Ai, Bin Chen, Yaokun Feng]]></description>
-    </item>
-    <item>
-      <title>On ill-distributed $B_3$ and $B_4$ sets</title>
-      <link>https://arxiv.org/abs/2611.03609</link>
-      <guid isPermaLink="false">arxiv:2611.03609</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文构造了在整数区间 $[1,n]$ 中分布极不均匀的 $B_3$ 和 $B_4$ 集合，给出了其计数函数的新下界。<br/><br/>命中: @Cosmin Pohoata<br/><br/>André Hisatsuga, Rafael Miyazaki, Cosmin Pohoata]]></description>
     </item>
   </channel>
 </rss>
