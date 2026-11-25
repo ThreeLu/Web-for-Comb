@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-24T12:44:37+00:00",
-  "total_days": 124,
-  "total_matched": 1334,
+  "generated": "2026-11-25T11:30:44+00:00",
+  "total_days": 125,
+  "total_matched": 1347,
   "daily": [
     {
       "date": "2026-06-02",
@@ -622,36 +622,41 @@
       "date": "2026-11-24",
       "matched": 12,
       "fetched": 154
+    },
+    {
+      "date": "2026-11-25",
+      "matched": 13,
+      "fetched": 93
     }
   ],
   "keywords": [
     [
       "threshold",
-      313
+      315
     ],
     [
       "chromatic number",
-      168
+      169
     ],
     [
       "Cayley graph",
-      110
+      113
     ],
     [
       "oriented",
       95
     ],
     [
+      "Ramsey number",
+      92
+    ],
+    [
       "extremal graph",
       90
     ],
     [
-      "Ramsey number",
-      90
-    ],
-    [
       "random graph",
-      81
+      83
     ],
     [
       "transversal",
@@ -663,7 +668,7 @@
     ],
     [
       "Latin square",
-      44
+      45
     ],
     [
       "Hamilton cycle",
@@ -682,11 +687,11 @@
       29
     ],
     [
-      "supersaturation",
-      25
+      "Hamiltonian cycle",
+      26
     ],
     [
-      "Hamiltonian cycle",
+      "supersaturation",
       25
     ],
     [
@@ -754,12 +759,12 @@
       7
     ],
     [
-      "tight Hamilton cycle",
+      "bootstrap percolation",
       7
     ],
     [
-      "bootstrap percolation",
-      6
+      "tight Hamilton cycle",
+      7
     ],
     [
       "book graph",
@@ -844,15 +849,19 @@
       6
     ],
     [
+      "Peter Keevash",
+      6
+    ],
+    [
       "Zach Hunter",
       6
     ],
     [
-      "Peter Keevash",
+      "Matthew Kwan",
       4
     ],
     [
-      "Matthew Kwan",
+      "Cosmin Pohoata",
       4
     ],
     [
@@ -873,10 +882,6 @@
     ],
     [
       "Noga Alon",
-      3
-    ],
-    [
-      "Cosmin Pohoata",
       3
     ],
     [

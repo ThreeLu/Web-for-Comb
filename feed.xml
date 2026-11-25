@@ -5,8 +5,99 @@
     <link>https://threelu.github.io/Web-for-Comb/</link>
     <description>每日匹配的组合数学与图论 arXiv 新论文（含中文 TL;DR）。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 24 Nov 2026 12:44:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 11:30:43 +0000</lastBuildDate>
     <atom:link href="https://threelu.github.io/Web-for-Comb/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ramsey numbers of fixed-length cycles, paths and stars in set-colored triple systems</title>
+      <link>https://arxiv.org/abs/2611.31290</link>
+      <guid isPermaLink="false">arxiv:2611.31290</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了集合着色三元系统中的 Ramsey 数，针对固定长度的线性/紧路径、线性/紧环以及星形图，给出了当边数 $n$ 趋于无穷或颜色数 $r$ 趋于无穷时的渐近公式。<br/><br/>命中: Ramsey number<br/><br/>Xuanyu Cao, Chunxiang Wang]]></description>
+    </item>
+    <item>
+      <title>Normal edge-transitive bi-Cayley graphs of prime valency over nonabelian simple groups</title>
+      <link>https://arxiv.org/abs/2611.31759</link>
+      <guid isPermaLink="false">arxiv:2611.31759</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文研究了素数度连通图，若其顶点上有一个非交换单群 $R$ 半正则作用且恰有两个轨道，则当 $R$ 在 $\operatorname{Aut}(\Gamma)$ 中的正规化子边传递时，$\Gamma$ 是二部图且 $R$ 在 $\operatorname{Aut}(\Gamma)$ 中特征，并应用于构造 $A_p$ 上的半对称 bi-Cayley 图。<br/><br/>命中: Cayley graph<br/><br/>Zai Ping Lu, Hai Ze Wang]]></description>
+    </item>
+    <item>
+      <title>A Sylow reduction for isomorphisms of Cayley graphs on abelian groups of cube-free order</title>
+      <link>https://arxiv.org/abs/2611.32366</link>
+      <guid isPermaLink="false">arxiv:2611.32366</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了对于立方自由阶的有限阿贝尔群上的 Cayley 图同构问题，在满足完全正规块系统序列的条件下，可以归约到其 Sylow 子群上的相应问题，从而肯定回答了 Dobson 提出的问题。<br/><br/>命中: Cayley graph<br/><br/>Tingzeng Wu, Liang Qin, Yong Yu, Xing Gao]]></description>
+    </item>
+    <item>
+      <title>On some off-diagonal hypergraph Ramsey problems</title>
+      <link>https://arxiv.org/abs/2611.32594</link>
+      <guid isPermaLink="false">arxiv:2611.32594</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文给出了 Fox 和 He 关于 $3$-uniform Ramsey 数 $r_3(K_4^-, K_n) \geq 2^{\Omega(n \log n)}$ 的一个新的简短证明，并推广到更高一致性的若干扩展问题。<br/><br/>命中: Ramsey number, @Cosmin Pohoata<br/><br/>Eion Mulrenin, Cosmin Pohoata]]></description>
+    </item>
+    <item>
+      <title>Erdős Distance Results for $k$-Degenerate Graphs with $m$ Edges</title>
+      <link>https://arxiv.org/abs/2611.32669</link>
+      <guid isPermaLink="false">arxiv:2611.32669</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了对于 $k$-退化图 $G$，在 $\mathbb{R}^d$ ($d \ge \max(2k,3)$) 中，由 $N$ 个点确定的边距离向量个数至少为 $N^{m/(d-1)-\varepsilon}$，其中 $m$ 是边数。<br/><br/>命中: threshold<br/><br/>Luv Barnwal, Yuda Chen, Eon Lee, Eyvindur Palsson, Braiden Pulver, Steven Senger]]></description>
+    </item>
+    <item>
+      <title>The majority game chromatic number for dense random graphs</title>
+      <link>https://arxiv.org/abs/2611.32746</link>
+      <guid isPermaLink="false">arxiv:2611.32746</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了对于任意固定的 $2/3&lt;p&lt;1$，Erdős--Rényi 随机图 $G_{n,p}$ 的 majority game chromatic number 以高概率等于 $3$。<br/><br/>命中: random graph, chromatic number<br/><br/>Stijn Cambie, Annika Heckel, Brahadeesh Sankarnarayanan, Gabriëlle Zwaneveld]]></description>
+    </item>
+    <item>
+      <title>Spanning cyclability of split graphs</title>
+      <link>https://arxiv.org/abs/2611.32794</link>
+      <guid isPermaLink="false">arxiv:2611.32794</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了若干关于 $K_{1,3}$-free 和 $\{K_{1,4}, K_{1,4}+e\}$-free split graphs 的连通度条件下 $k$-spanning cyclability 与 $k$-edge spanning cyclability 的充分条件，推广了这些图类上已有的 Hamilton 性质结果。<br/><br/>命中: Hamiltonian cycle<br/><br/>Jingfan Zai, Wenjing Lv, Eminjan Sabir]]></description>
+    </item>
+    <item>
+      <title>Undershoot of h-fold sumsets: Apéry spectra, similar ordering and the three-distance theorem</title>
+      <link>https://arxiv.org/abs/2611.33046</link>
+      <guid isPermaLink="false">arxiv:2611.33046</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文研究了有限集合 $A_0$ 的 $h$-重和集 $hA_0$ 在目标 $T$ 下的 undershoot 总量，刻画了其随 $h$ 变化的渐近极限、达到方式，并联系到 Apéry 谱、相似排序与 three-distance theorem。<br/><br/>命中: threshold<br/><br/>Prashant Chaudhary, Kapil Khandelwal]]></description>
+    </item>
+    <item>
+      <title>Efficient reconfiguration, polynomial decompositions and approximate counting</title>
+      <link>https://arxiv.org/abs/2611.33120</link>
+      <guid isPermaLink="false">arxiv:2611.33120</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文证明了多项式分解引理，并利用它研究平面格区域上保持线和的整数赋值重配置问题，进而应用于近似计数。<br/><br/>命中: Latin square, @Peter Keevash<br/><br/>Peter Keevash, Jeck Lim]]></description>
+    </item>
+    <item>
+      <title>Dominoes tiling a common figure</title>
+      <link>https://arxiv.org/abs/2611.33154</link>
+      <guid isPermaLink="false">arxiv:2611.33154</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文证明了对于任意有限多个 domino（$\mathbb{Z}^2$ 中的二元子集），存在一个有限非空集合 $B\subset\mathbb{Z}^2$，使得 $B$ 可以分别被每个 domino 的平移副本划分。<br/><br/>命中: @Peter Keevash<br/><br/>Peter Keevash, Jeck Lim]]></description>
+    </item>
+    <item>
+      <title>Temporal Inhomogeneous Random Graphs</title>
+      <link>https://arxiv.org/abs/2611.32717</link>
+      <guid isPermaLink="false">arxiv:2611.32717</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文将 Burova–Lugosi–Perarnau 关于 temporal stochastic block model 的结果推广到基于 graphon 的 inhomogeneous random graphs，在连接概率为 $\log n/n$ 的稀疏区域研究由随机时间戳边序诱导的 increasing paths 的可达集大小及最长/最短 increasing path 长度。<br/><br/>命中: random graph<br/><br/>Sofiya Burova, Francisco Calvillo]]></description>
+    </item>
+    <item>
+      <title>The tower transition in majority bootstrap percolation</title>
+      <link>https://arxiv.org/abs/2611.33087</link>
+      <guid isPermaLink="false">arxiv:2611.33087</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文研究了在 $d$ 维环面 $\mathbb{Z}_n^d$ 上多数 bootstrap percolation 的临界密度，揭示了临界密度与塔函数 $H(n)$（满足 $2 \uparrow\uparrow H(n) \ge n$ 的最小 $h$）之间的精确关系，并给出了当 $H(n)/d \to \rho$ 时的极限密度 $(1-\rho)/(2-\rho)$。<br/><br/>命中: bootstrap percolation<br/><br/>Vyacheslav Koval, Yuval Peres]]></description>
+    </item>
+    <item>
+      <title>Sparse Additive Spanners and the Cost Spectra of Group Actions</title>
+      <link>https://arxiv.org/abs/2611.32607</link>
+      <guid isPermaLink="false">arxiv:2611.32607</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文研究了Cayley图的稀疏加性spanner，通过不变随机生成子图在保持顶点集且距离增加不超过固定加性常数的条件下，探讨了平均度可达到的最小值，并引入了群作用的成本谱概念。<br/><br/>命中: Cayley graph<br/><br/>Itai Benjamini]]></description>
+    </item>
     <item>
       <title>Enumerative Chromatic Choosability of Complete Multipartite Graphs with Small Partite Sets</title>
       <link>https://arxiv.org/abs/2611.28340</link>
@@ -1301,104 +1392,6 @@
       <guid isPermaLink="false">arxiv:2611.05532</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[本文研究了非均匀标记格点模型下的图 shotgun assembly 问题，证明了当 $d \geq 2$ 时重构不可能性的一个充分条件，该条件在均匀情形下与已知阈值一致。<br/><br/>命中: threshold<br/><br/>Julia Gaudio, Charlie K. Guan, Andrew Jin]]></description>
-    </item>
-    <item>
-      <title>Circular flows and bisections of random regular graphs</title>
-      <link>https://arxiv.org/abs/2611.03763</link>
-      <guid isPermaLink="false">arxiv:2611.03763</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了随机正则图以高概率具有较小的 circular flow number，并解决了关于最大二分和方向划分间隙的猜想。<br/><br/>命中: threshold<br/><br/>Amir Jafari]]></description>
-    </item>
-    <item>
-      <title>The Iterated Local Transitivity Model for oriented graphs</title>
-      <link>https://arxiv.org/abs/2611.03843</link>
-      <guid isPermaLink="false">arxiv:2611.03843</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文提出了面向有向图的迭代局部传递模型（ILTO），推广了锦标赛的迭代局部模型（ILMT），并研究了其普适性、模体、支配数、警察数和二色数等性质。<br/><br/>命中: oriented graph, oriented<br/><br/>Anthony Bonato, MacKenzie Carr, Ketan Chaudhary, Trent G. Marbach, Teddy Mishura]]></description>
-    </item>
-    <item>
-      <title>On the lower- and upper bounds of three-colored anti-Ramsey numbers</title>
-      <link>https://arxiv.org/abs/2611.03878</link>
-      <guid isPermaLink="false">arxiv:2611.03878</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究三色 anti-Ramsey 参数 $\xi(G)$，即最大的 $n$ 使得 $K_n$ 存在红蓝绿边染色且所有 $G$ 的副本都呈现三种颜色，并给出 $\xi(K_5)\ge 19$ 与 $\xi(K_6)\ge 31$ 的下界。<br/><br/>命中: Ramsey number<br/><br/>Máté Giesz]]></description>
-    </item>
-    <item>
-      <title>Well-Covered Powers: Cartesian Products and Cayley Graphs</title>
-      <link>https://arxiv.org/abs/2611.03956</link>
-      <guid isPermaLink="false">arxiv:2611.03956</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了图的幂具有良覆盖性质（well-covered powers）的图类，重点刻画了笛卡尔积和Cayley图，并给出了若干分类和构造。<br/><br/>命中: Cayley graph<br/><br/>Haobo Ma, Thanh Vu, Wenlin Zhang]]></description>
-    </item>
-    <item>
-      <title>Infinitely Many Almost-Uniform 3-Qualitative Independence Hypergraphs are Cores</title>
-      <link>https://arxiv.org/abs/2611.04384</link>
-      <guid isPermaLink="false">arxiv:2611.04384</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了对于无穷多个 $n$，几乎均匀的 $3$-定性独立超图 $3\text{-}AUQI(2n+1,2)$ 是 cores，并由此得到 $3\text{-}QI(9,2)$ 是 core 以及强色数的下界。<br/><br/>命中: combinatorial design, chromatic number<br/><br/>Raina Mary Thomas, Yasmeen Akhtar]]></description>
-    </item>
-    <item>
-      <title>The Lovász Local Lemma Is Sharp for the Hat Guessing Number</title>
-      <link>https://arxiv.org/abs/2611.04577</link>
-      <guid isPermaLink="false">arxiv:2611.04577</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了对于最大度至多为 $\Delta$ 的图，hat guessing number 的 Lovász Local Lemma 上界 $e\Delta$ 是渐近紧的，即存在图使得 $\textrm{HG}(G) \ge (e-\varepsilon)\Delta$。<br/><br/>命中: Lovász local lemma<br/><br/>Thomas Delépine, Matthieu Rosenfeld]]></description>
-    </item>
-    <item>
-      <title>Two-block paths in oriented graphs under the Ore-type condition</title>
-      <link>https://arxiv.org/abs/2611.04691</link>
-      <guid isPermaLink="false">arxiv:2611.04691</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了 Jackson 定理的两块（two-block）类比：在 Ore 型条件下，每个最小半度 $\delta(D)\ge K$ 且对任意非边有序对 $(u,v)$ 满足 $d_D^+(u)+d_D^-(v)\ge K-1$ 的有向图都包含所有长度和不超过 $K$ 的两块有向路径 $P(s,r)$ 及其反向 $Q(s,r)$。<br/><br/>命中: oriented graph, oriented<br/><br/>Ke Zhao, Jia Zhou, Yunshu Gao]]></description>
-    </item>
-    <item>
-      <title>The Maximum Second Zagreb Spectral Radius of Trees, Unicyclic Graphs and Bicyclic Graphs</title>
-      <link>https://arxiv.org/abs/2611.05057</link>
-      <guid isPermaLink="false">arxiv:2611.05057</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了对于 $q\in\{0,1,2\}$ 和所有 $n\ge4$，在 $n$ 个顶点且圈秩为 $q$ 的连通图中，使第二 Zagreb 矩阵 $Z(G)=D(G)A(G)D(G)$ 的谱半径最大的图是唯一的，并确定了其结构，从而证实了 Jiang 等人的猜想和 Shen 与 Shan 猜想的三部分，且给出了最佳阈值。<br/><br/>命中: threshold<br/><br/>Juan Wang, Genjie Wang]]></description>
-    </item>
-    <item>
-      <title>Odd-ordered Cayley graphs satisfy Erdős--Gyárfás</title>
-      <link>https://arxiv.org/abs/2611.05060</link>
-      <guid isPermaLink="false">arxiv:2611.05060</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了奇数阶 Cayley 图满足 Erdős–Gyárfás 猜想，即最小度至少为 3 的图必含长度为 2 的幂的圈，并由此推出有限幂零群的 Cayley 图也满足该猜想。<br/><br/>命中: Cayley graph<br/><br/>Michael C. Burkhart]]></description>
-    </item>
-    <item>
-      <title>The Connectivity Threshold for Friends and Strangers graphs</title>
-      <link>https://arxiv.org/abs/2611.05254</link>
-      <guid isPermaLink="false">arxiv:2611.05254</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了当 $G$ 和 $H$ 为 Erdős-Rényi 随机图时，Friends and Strangers 图 $FS(G,H)$ 的连通性阈值为 $n^{-1/2}\sqrt{\log n}$（相差常数倍），从而回答了 Alon、Defant 和 Kravitz 提出的问题。<br/><br/>命中: random graph, threshold<br/><br/>Bruno Baldissera, Gabriel Dias do Couto, Simon Griffiths, Luiz Moreira]]></description>
-    </item>
-    <item>
-      <title>On the number of tiles in $[n]^d$</title>
-      <link>https://arxiv.org/abs/2611.05321</link>
-      <guid isPermaLink="false">arxiv:2611.05321</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了 $[n]^d$ 中能通过平移铺砌 $\mathbb{Z}^d$ 的子集数量 $T(n,d)$，渐近确定了 $T(n,1)$，并给出高维下 $T(n,d)$ 的近乎紧的上下界。<br/><br/>命中: Cayley graph<br/><br/>Anubhab Ghosal, Jeck Lim, Elad Tzalik]]></description>
-    </item>
-    <item>
-      <title>Associahedra are 12-colourable</title>
-      <link>https://arxiv.org/abs/2611.05323</link>
-      <guid isPermaLink="false">arxiv:2611.05323</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文为所有 associahedra 构造了合法的 12-着色，首次给出该族图色数的常数上界，并否定了 Fabila-Monroy 等人 2009 年的猜想。<br/><br/>命中: chromatic number<br/><br/>Jane Tan]]></description>
-    </item>
-    <item>
-      <title>Transfer of Weisfeiler-Leman equivalence under graph operations</title>
-      <link>https://arxiv.org/abs/2611.05366</link>
-      <guid isPermaLink="false">arxiv:2611.05366</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了 Weisfeiler-Leman 等价关系在图操作下的转移问题，精确确定了线图操作 $L$ 的转移参数 $\tau_L(k)=2k+1$（$k\ge2$），并推广到 $(r,S)$-线图。<br/><br/>命中: treewidth<br/><br/>Dmitriy Kunisky, Hamilton Sawczuk]]></description>
-    </item>
-    <item>
-      <title>The smallest-parts function and elliptic curves</title>
-      <link>https://arxiv.org/abs/2611.04387</link>
-      <guid isPermaLink="false">arxiv:2611.04387</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文类比 Ono 关于分拆函数 $p(n)$ 的 CM trace 方法，利用 theta-lift 与模迹技术，为 Andrews 最小部分分拆函数 $spt(n)$ 建立了模 $5$、$7$、$13$ 的同余式。<br/><br/>命中: oriented<br/><br/>Ajit Singh]]></description>
     </item>
   </channel>
 </rss>
