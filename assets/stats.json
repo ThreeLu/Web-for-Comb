@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-26T11:12:41+00:00",
-  "total_days": 126,
-  "total_matched": 1359,
+  "generated": "2026-11-30T11:58:21+00:00",
+  "total_days": 127,
+  "total_matched": 1381,
   "daily": [
     {
       "date": "2026-06-02",
@@ -632,32 +632,37 @@
       "date": "2026-11-26",
       "matched": 12,
       "fetched": 75
+    },
+    {
+      "date": "2026-11-30",
+      "matched": 22,
+      "fetched": 151
     }
   ],
   "keywords": [
     [
       "threshold",
-      316
+      321
     ],
     [
       "chromatic number",
-      171
+      174
     ],
     [
       "Cayley graph",
-      113
+      114
     ],
     [
       "oriented",
-      98
+      99
     ],
     [
       "Ramsey number",
-      92
+      94
     ],
     [
       "extremal graph",
-      90
+      92
     ],
     [
       "random graph",
@@ -665,11 +670,11 @@
     ],
     [
       "transversal",
-      62
+      64
     ],
     [
       "Turán number",
-      47
+      49
     ],
     [
       "Latin square",
@@ -677,15 +682,15 @@
     ],
     [
       "Hamilton cycle",
-      41
+      43
     ],
     [
       "oriented graph",
-      38
+      39
     ],
     [
       "Hamiltonicity",
-      31
+      32
     ],
     [
       "treewidth",
@@ -705,7 +710,7 @@
     ],
     [
       "generalized Turán",
-      18
+      19
     ],
     [
       "list coloring",
@@ -721,7 +726,7 @@
     ],
     [
       "Hamilton path",
-      10
+      11
     ],
     [
       "hitting time",
@@ -785,7 +790,7 @@
     ],
     [
       "induced Ramsey",
-      4
+      5
     ],
     [
       "semi-random",
@@ -812,6 +817,10 @@
       3
     ],
     [
+      "graph removal lemma",
+      3
+    ],
+    [
       "rainbow matching",
       3
     ],
@@ -830,27 +839,23 @@
     [
       "random perturbation",
       2
-    ],
-    [
-      "Ramsey multiplicity",
-      2
     ]
   ],
   "authors": [
     [
       "Hong Liu",
-      18
+      19
     ],
     [
       "Benny Sudakov",
       12
     ],
     [
-      "Richard Montgomery",
-      6
+      "Andrey Kupavskii",
+      8
     ],
     [
-      "Andrey Kupavskii",
+      "Richard Montgomery",
       6
     ],
     [
@@ -860,6 +865,10 @@
     [
       "Zach Hunter",
       6
+    ],
+    [
+      "Rajko Nenadov",
+      5
     ],
     [
       "Matthew Kwan",
@@ -879,10 +888,6 @@
     ],
     [
       "Marcelo Campos",
-      4
-    ],
-    [
-      "Rajko Nenadov",
       4
     ],
     [
