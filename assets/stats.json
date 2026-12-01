@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T11:58:21+00:00",
-  "total_days": 127,
-  "total_matched": 1381,
+  "generated": "2026-12-01T19:39:17+00:00",
+  "total_days": 128,
+  "total_matched": 1404,
   "daily": [
     {
       "date": "2026-06-02",
@@ -637,20 +637,25 @@
       "date": "2026-11-30",
       "matched": 22,
       "fetched": 151
+    },
+    {
+      "date": "2026-12-01",
+      "matched": 23,
+      "fetched": 204
     }
   ],
   "keywords": [
     [
       "threshold",
-      321
+      326
     ],
     [
       "chromatic number",
-      174
+      179
     ],
     [
       "Cayley graph",
-      114
+      117
     ],
     [
       "oriented",
@@ -658,11 +663,11 @@
     ],
     [
       "Ramsey number",
-      94
+      97
     ],
     [
       "extremal graph",
-      92
+      93
     ],
     [
       "random graph",
@@ -674,15 +679,15 @@
     ],
     [
       "Turán number",
-      49
+      51
     ],
     [
       "Latin square",
-      45
+      46
     ],
     [
       "Hamilton cycle",
-      43
+      44
     ],
     [
       "oriented graph",
@@ -690,22 +695,22 @@
     ],
     [
       "Hamiltonicity",
-      32
+      33
     ],
     [
       "treewidth",
-      30
+      32
     ],
     [
       "Hamiltonian cycle",
       26
     ],
     [
-      "supersaturation",
-      25
+      "Turán problem",
+      26
     ],
     [
-      "Turán problem",
+      "supersaturation",
       25
     ],
     [
@@ -722,11 +727,11 @@
     ],
     [
       "hypergraph container",
-      12
+      13
     ],
     [
       "Hamilton path",
-      11
+      12
     ],
     [
       "hitting time",
@@ -734,6 +739,10 @@
     ],
     [
       "block design",
+      9
+    ],
+    [
+      "container method",
       9
     ],
     [
@@ -757,10 +766,6 @@
       8
     ],
     [
-      "container method",
-      8
-    ],
-    [
       "additive combinatorics",
       7
     ],
@@ -777,6 +782,10 @@
       7
     ],
     [
+      "induced Ramsey",
+      6
+    ],
+    [
       "book graph",
       6
     ],
@@ -786,10 +795,6 @@
     ],
     [
       "multicolour Ramsey",
-      5
-    ],
-    [
-      "induced Ramsey",
       5
     ],
     [
@@ -821,6 +826,10 @@
       3
     ],
     [
+      "rainbow Turán",
+      3
+    ],
+    [
       "rainbow matching",
       3
     ],
@@ -834,10 +843,6 @@
     ],
     [
       "Existence Conjecture",
-      2
-    ],
-    [
-      "random perturbation",
       2
     ]
   ],
