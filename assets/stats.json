@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T19:39:17+00:00",
-  "total_days": 128,
-  "total_matched": 1404,
+  "generated": "2026-12-03T00:46:58+00:00",
+  "total_days": 129,
+  "total_matched": 1429,
   "daily": [
     {
       "date": "2026-06-02",
@@ -642,52 +642,57 @@
       "date": "2026-12-01",
       "matched": 23,
       "fetched": 204
+    },
+    {
+      "date": "2026-12-03",
+      "matched": 25,
+      "fetched": 111
     }
   ],
   "keywords": [
     [
       "threshold",
-      326
+      337
     ],
     [
       "chromatic number",
-      179
+      180
     ],
     [
       "Cayley graph",
-      117
+      118
     ],
     [
       "oriented",
-      99
+      100
     ],
     [
       "Ramsey number",
-      97
+      99
     ],
     [
       "extremal graph",
-      93
+      94
     ],
     [
       "random graph",
-      86
+      88
     ],
     [
       "transversal",
-      64
+      65
     ],
     [
       "Turán number",
-      51
+      52
     ],
     [
       "Latin square",
-      46
+      47
     ],
     [
       "Hamilton cycle",
-      44
+      45
     ],
     [
       "oriented graph",
@@ -723,7 +728,7 @@
     ],
     [
       "Ramsey theory",
-      13
+      14
     ],
     [
       "hypergraph container",
@@ -735,10 +740,22 @@
     ],
     [
       "hitting time",
+      11
+    ],
+    [
+      "diagonal Ramsey",
       10
     ],
     [
+      "combinatorial design",
+      9
+    ],
+    [
       "block design",
+      9
+    ],
+    [
+      "Lovász local lemma",
       9
     ],
     [
@@ -746,23 +763,15 @@
       9
     ],
     [
-      "diagonal Ramsey",
-      9
-    ],
-    [
-      "combinatorial design",
-      8
-    ],
-    [
       "probabilistic method",
       8
     ],
     [
-      "extremal combinatorics",
+      "bootstrap percolation",
       8
     ],
     [
-      "Lovász local lemma",
+      "extremal combinatorics",
       8
     ],
     [
@@ -771,10 +780,6 @@
     ],
     [
       "regularity lemma",
-      7
-    ],
-    [
-      "bootstrap percolation",
       7
     ],
     [
@@ -822,6 +827,10 @@
       3
     ],
     [
+      "Ramsey multiplicity",
+      3
+    ],
+    [
       "graph removal lemma",
       3
     ],
@@ -840,10 +849,6 @@
     [
       "pancyclic",
       3
-    ],
-    [
-      "Existence Conjecture",
-      2
     ]
   ],
   "authors": [
@@ -853,11 +858,15 @@
     ],
     [
       "Benny Sudakov",
-      12
+      13
     ],
     [
       "Andrey Kupavskii",
       8
+    ],
+    [
+      "Zach Hunter",
+      7
     ],
     [
       "Richard Montgomery",
@@ -868,8 +877,8 @@
       6
     ],
     [
-      "Zach Hunter",
-      6
+      "Cosmin Pohoata",
+      5
     ],
     [
       "Rajko Nenadov",
@@ -877,10 +886,6 @@
     ],
     [
       "Matthew Kwan",
-      4
-    ],
-    [
-      "Cosmin Pohoata",
       4
     ],
     [
@@ -904,16 +909,16 @@
       3
     ],
     [
+      "Nemanja Draganić",
+      3
+    ],
+    [
       "Jacob Fox",
       3
     ],
     [
       "Luke Postle",
       3
-    ],
-    [
-      "Nemanja Draganić",
-      2
     ],
     [
       "Robert Morris",
