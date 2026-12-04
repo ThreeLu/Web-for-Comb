@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T00:46:58+00:00",
-  "total_days": 129,
-  "total_matched": 1429,
+  "generated": "2026-12-04T03:23:44+00:00",
+  "total_days": 130,
+  "total_matched": 1451,
   "daily": [
     {
       "date": "2026-06-02",
@@ -647,36 +647,41 @@
       "date": "2026-12-03",
       "matched": 25,
       "fetched": 111
+    },
+    {
+      "date": "2026-12-04",
+      "matched": 22,
+      "fetched": 97
     }
   ],
   "keywords": [
     [
       "threshold",
-      337
+      345
     ],
     [
       "chromatic number",
-      180
+      181
     ],
     [
       "Cayley graph",
-      118
+      119
+    ],
+    [
+      "Ramsey number",
+      103
     ],
     [
       "oriented",
       100
     ],
     [
-      "Ramsey number",
-      99
-    ],
-    [
       "extremal graph",
-      94
+      96
     ],
     [
       "random graph",
-      88
+      89
     ],
     [
       "transversal",
@@ -692,7 +697,7 @@
     ],
     [
       "Hamilton cycle",
-      45
+      47
     ],
     [
       "oriented graph",
@@ -700,7 +705,7 @@
     ],
     [
       "Hamiltonicity",
-      33
+      35
     ],
     [
       "treewidth",
@@ -731,16 +736,16 @@
       14
     ],
     [
+      "Hamilton path",
+      13
+    ],
+    [
       "hypergraph container",
       13
     ],
     [
-      "Hamilton path",
-      12
-    ],
-    [
       "hitting time",
-      11
+      12
     ],
     [
       "diagonal Ramsey",
@@ -854,7 +859,7 @@
   "authors": [
     [
       "Hong Liu",
-      19
+      20
     ],
     [
       "Benny Sudakov",
