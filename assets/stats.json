@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T03:23:44+00:00",
-  "total_days": 130,
-  "total_matched": 1451,
+  "generated": "2026-12-07T11:51:10+00:00",
+  "total_days": 131,
+  "total_matched": 1461,
   "daily": [
     {
       "date": "2026-06-02",
@@ -652,28 +652,33 @@
       "date": "2026-12-04",
       "matched": 22,
       "fetched": 97
+    },
+    {
+      "date": "2026-12-07",
+      "matched": 10,
+      "fetched": 84
     }
   ],
   "keywords": [
     [
       "threshold",
-      345
+      346
     ],
     [
       "chromatic number",
-      181
+      182
     ],
     [
       "Cayley graph",
-      119
+      120
     ],
     [
       "Ramsey number",
-      103
+      104
     ],
     [
       "oriented",
-      100
+      101
     ],
     [
       "extremal graph",
@@ -701,7 +706,7 @@
     ],
     [
       "oriented graph",
-      39
+      40
     ],
     [
       "Hamiltonicity",
@@ -709,19 +714,19 @@
     ],
     [
       "treewidth",
-      32
+      34
     ],
     [
       "Hamiltonian cycle",
+      29
+    ],
+    [
+      "supersaturation",
       26
     ],
     [
       "Turán problem",
       26
-    ],
-    [
-      "supersaturation",
-      25
     ],
     [
       "generalized Turán",
@@ -736,11 +741,11 @@
       14
     ],
     [
-      "Hamilton path",
-      13
+      "hypergraph container",
+      14
     ],
     [
-      "hypergraph container",
+      "Hamilton path",
       13
     ],
     [
@@ -886,6 +891,10 @@
       5
     ],
     [
+      "Marcelo Campos",
+      5
+    ],
+    [
       "Rajko Nenadov",
       5
     ],
@@ -902,7 +911,7 @@
       4
     ],
     [
-      "Marcelo Campos",
+      "Luke Postle",
       4
     ],
     [
@@ -919,10 +928,6 @@
     ],
     [
       "Jacob Fox",
-      3
-    ],
-    [
-      "Luke Postle",
       3
     ],
     [

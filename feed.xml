@@ -5,8 +5,78 @@
     <link>https://threelu.github.io/Web-for-Comb/</link>
     <description>每日匹配的组合数学与图论 arXiv 新论文（含中文 TL;DR）。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:23:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:51:09 +0000</lastBuildDate>
     <atom:link href="https://threelu.github.io/Web-for-Comb/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Backbite reconfiguration of Hamiltonian paths under Ore's condition</title>
+      <link>https://arxiv.org/abs/2612.06842</link>
+      <guid isPermaLink="false">arxiv:2612.06842</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文证明了在满足 Ore 条件的 $n$ 顶点图 $G$ 上，Hamiltonian path 的 backbite 重配置图 $R(G)$ 是连通的，且直径至多 $174n+6$；同时给出 Hamiltonian cycle 之间用至多替换 4 条边的 switch 连接的界。<br/><br/>命中: Hamiltonian cycle<br/><br/>Albi Kazazi]]></description>
+    </item>
+    <item>
+      <title>Existence of Folkman graphs arrowing triangles</title>
+      <link>https://arxiv.org/abs/2612.06912</link>
+      <guid isPermaLink="false">arxiv:2612.06912</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[利用 Reiher–Rödl 的 girth Ramsey theorem，证明了对任意树宽至少为三的图 $H$ 和任意正整数 $k$，存在一个 $H$-free 图使得其任意 $k$-边染色都包含单色三角形，从而解决了 $F_e(K_3,K_3;\overline{P_2\cup P_3})$ 的存在性问题。<br/><br/>命中: treewidth<br/><br/>Richard M. Low, Stanisław Radziszowski, William J. Wesley]]></description>
+    </item>
+    <item>
+      <title>Pentagon supersaturation beyond the Mubayi_Solymosi bound</title>
+      <link>https://arxiv.org/abs/2612.07047</link>
+      <guid isPermaLink="false">arxiv:2612.07047</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了当 $n^{3/2}\ll m\ll n^2$ 时，$n$ 个顶点 $m$ 条边的线性三元系中松五边形的最小数量 $F(n,m)=\omega(m^6/n^7)$，从而否定了 Mubayi 和 Solymosi 关于该下界具有正确阶的猜想，并给出了基于广义六边形的上界构造。<br/><br/>命中: supersaturation<br/><br/>Liping Zhang, Buze Guo, Qinghai Liu, Jinze Hu, Menghan Ma, Yanmei Hong]]></description>
+    </item>
+    <item>
+      <title>Quantitative bounds for graph Grothendieck constants</title>
+      <link>https://arxiv.org/abs/2612.07169</link>
+      <guid isPermaLink="false">arxiv:2612.07169</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文构造了无三角形图和 abelian Cayley 图的反例，否定了 Alon 提出的图 Grothendieck 常数的对数下界猜想，并给出了该对数界成立的结构性条件，同时建立了任意有限简单图的 Grothendieck 常数的对数下界并改进了其上界。<br/><br/>命中: Cayley graph<br/><br/>Jinsong Wu, Fulin Yang]]></description>
+    </item>
+    <item>
+      <title>Hamiltonian cycles through two independent edges in 2-connected regular graphs</title>
+      <link>https://arxiv.org/abs/2612.07207</link>
+      <guid isPermaLink="false">arxiv:2612.07207</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文证明了每个顶点数至多 $2k-2$ 的 2-连通 $k$-正则图都包含经过任意两条指定独立边的 Hamiltonian cycle，且该界对偶数 $k$ 是紧的。<br/><br/>命中: Hamiltonian cycle<br/><br/>Xia Lia, Weihua Yang]]></description>
+    </item>
+    <item>
+      <title>Every $K_{t+1}$-minor-free graph is $200t$-colourable</title>
+      <link>https://arxiv.org/abs/2612.07294</link>
+      <guid isPermaLink="false">arxiv:2612.07294</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明每个不含 $K_{t+1}$ minor 的图是 $200t$-可着色的且 $219t$-可选的，从而给出 Linear Hadwiger Conjecture 和 Linear List Hadwiger Theorem 中绝对常数的显式小界。<br/><br/>命中: @Luke Postle<br/><br/>Luke Postle, David R. Wood]]></description>
+    </item>
+    <item>
+      <title>Large seven-connected graphs with no $K_7$ minor are two-apex</title>
+      <link>https://arxiv.org/abs/2612.07532</link>
+      <guid isPermaLink="false">arxiv:2612.07532</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[证明了存在绝对常数 $N_7$，使得每个顶点数至少为 $N_7$ 且不含 $K_7$ minor 的七连通图在删除至多两个顶点后变为平面图，并给出了边数上界、度-7 顶点聚集性以及六色性等推论，且所有结果在 Lean 4 中形式化。<br/><br/>命中: threshold, treewidth<br/><br/>Cavit Erginsoy]]></description>
+    </item>
+    <item>
+      <title>Sparse arc-disjoint spanning strong subdigraphs in dense digraphs</title>
+      <link>https://arxiv.org/abs/2612.07611</link>
+      <guid isPermaLink="false">arxiv:2612.07611</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了足够大的 $k$-arc-strong tournament 包含 $k$ 个两两 arc-disjoint 的 spanning strong subdigraph，并在稠密有向图中构造了每个子图边数至多 $n+8k+2\ell-10$ 的稀疏版本。<br/><br/>命中: Hamiltonian cycle, oriented graph, oriented<br/><br/>Jia Zhou, Jørgen Bang-Jensen, Yunshu Gao]]></description>
+    </item>
+    <item>
+      <title>The lower envelope of the graph Grothendieck constant</title>
+      <link>https://arxiv.org/abs/2612.07715</link>
+      <guid isPermaLink="false">arxiv:2612.07715</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文确定了当补图的 Lovász 数趋于无穷时图 Grothendieck 常数的渐近下确界，证明其等于经典实 Grothendieck 常数，从而回答了 Alon、Makarychev、Makarychev 和 Naor 提出的问题。<br/><br/>命中: chromatic number<br/><br/>Jinsong Wu, Fulin Yang]]></description>
+    </item>
+    <item>
+      <title>Containers meets Park--Pham</title>
+      <link>https://arxiv.org/abs/2612.07914</link>
+      <guid isPermaLink="false">arxiv:2612.07914</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了一个参数依赖为对数级超图 container lemma，并展示了其在概率组合学中的应用，特别是改进了有界最大度图的 size Ramsey 数上界以及 $G(n,p)$ 对生成图的 universality 阈值。<br/><br/>命中: hypergraph container, Ramsey number, size Ramsey, @Marcelo Campos<br/><br/>Marcelo Campos, Xinbu Cheng]]></description>
+    </item>
     <item>
       <title>White's conjecture, exchange defects and sharp Gröbner bounds for matroids</title>
       <link>https://arxiv.org/abs/2612.02473</link>
@@ -1336,76 +1406,6 @@
       <guid isPermaLink="false">arxiv:2611.21886</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[本文证明了对于任意函数 $f:\mathbf{N}\to\mathbf{N}$，存在一个有限生成群 $G$，其 MIF 增长函数比 $f$ 增长更快，从而回答了 Bradford 的问题，并首次给出了非 selfless 的有限生成 MIF 群的例子。<br/><br/>命中: Cayley graph<br/><br/>Yash Lodha]]></description>
-    </item>
-    <item>
-      <title>Independent Sets in $C_4$-Free Planar Graphs: Sharp Claw-Free Bounds and Structural Reductions</title>
-      <link>https://arxiv.org/abs/2611.19256</link>
-      <guid isPermaLink="false">arxiv:2611.19256</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文证明了无爪且无 $C_4$ 的平面图满足分数色数 $\chi_f(G) \le 31/10$，并给出了关于独立集猜想的若干结构性结果。<br/><br/>命中: chromatic number<br/><br/>Zhou Guofei]]></description>
-    </item>
-    <item>
-      <title>Hadwiger-Debrunner numbers from rainbow Turán numbers and beyond</title>
-      <link>https://arxiv.org/abs/2611.19281</link>
-      <guid isPermaLink="false">arxiv:2611.19281</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文通过三种互补构造改进了 Hadwiger-Debrunner 数 $\operatorname{HD}_d(p,q)$ 的下界，并建立了从高维整数网格中一般位置子集大小上界到 Hadwiger-Debrunner 数下界的转移论证。<br/><br/>命中: rainbow Turán, Turán number, hypergraph container<br/><br/>Wenchong Chen, Gennian Ge, Yang Shu]]></description>
-    </item>
-    <item>
-      <title>The Common-Color Spectrum of Endpoint Set-Coloring Ramsey Numbers</title>
-      <link>https://arxiv.org/abs/2611.19312</link>
-      <guid isPermaLink="false">arxiv:2611.19312</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了端点集着色 Ramsey 数 $R(n;r,r-1,t)$ 的公共颜色谱，证明了 $f_{r,n}(t)$ 的上下界，并刻画了其增量结构。<br/><br/>命中: Ramsey number<br/><br/>Guantao Chen, Qiong Fan, Chunxiang Wang]]></description>
-    </item>
-    <item>
-      <title>On the multiplicity of the Laplacian eigenvalue 1 of a graph</title>
-      <link>https://arxiv.org/abs/2611.19326</link>
-      <guid isPermaLink="false">arxiv:2611.19326</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文证明了对于固定的 $n\ge \big\lceil\frac{3+\sqrt{8k+1}}{2}\big\rceil$ 和 $k\ge0$，$n$ 阶 $k$-圈图 $G$ 的 Laplacian 特征值 $1$ 的重数 $m_G(1)$ 至多为 $n-\big\lceil\frac{3+\sqrt{8k+1}}{2}\big\rceil$，并完全刻画了达到该上界的极图。<br/><br/>命中: extremal graph<br/><br/>Fei Wen, Kai Wang, Tao Wang]]></description>
-    </item>
-    <item>
-      <title>Ramsey goodness of large generalized fans</title>
-      <link>https://arxiv.org/abs/2611.19434</link>
-      <guid isPermaLink="false">arxiv:2611.19434</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文解决了 Liu 和 Li 提出的关于 $p=1$ 时广义扇图 $K_1+nH$ 的 Ramsey goodness 问题，完整刻画了使 $K_1+nH$ 为 $G$-good 的图 $G$。<br/><br/>命中: Ramsey number<br/><br/>Shaonan Mi, Ye Wang]]></description>
-    </item>
-    <item>
-      <title>Ramsey Numbers of Most Even-Linked Double Stars</title>
-      <link>https://arxiv.org/abs/2611.19632</link>
-      <guid isPermaLink="false">arxiv:2611.19632</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文确定了当 $m \geq p-2 \geq 0$ 时 even-linked double star $S_{2p}(n,m)$ 的 Ramsey 数，给出了精确公式 $r(S_{2p}(n,m)) = \max(2n+2p-1, n+2m+3p-1)$。<br/><br/>命中: Ramsey number<br/><br/>Chaitanya Karamchedu, Mithra Karamchedu, Maria Klawe, Andrés R. Vindas-Meléndez]]></description>
-    </item>
-    <item>
-      <title>Associahedra are 8-colourable</title>
-      <link>https://arxiv.org/abs/2611.19659</link>
-      <guid isPermaLink="false">arxiv:2611.19659</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文改进了 Tan 的论证，证明了 associahedra 是 8-可着色的，将此前已知的 12-着色上界降低到 8。<br/><br/>命中: chromatic number<br/><br/>David R Wood]]></description>
-    </item>
-    <item>
-      <title>Asymptotics of the three-color Hadwiger-Ramsey numbers</title>
-      <link>https://arxiv.org/abs/2611.19834</link>
-      <guid isPermaLink="false">arxiv:2611.19834</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文确定了 three-color Hadwiger-Ramsey number 的渐近行为：$R_h(k;3) = (\beta^{-1} + o(1))k\sqrt{\ln k}$，其中 $\beta^{-1} = 2/\sqrt{-\ln(10-4\sqrt6)} = 1.58149\ldots$。<br/><br/>命中: Ramsey number<br/><br/>Sergey Norin, Neil Rahman]]></description>
-    </item>
-    <item>
-      <title>Saturation and Semi-Saturation Numbers of Joins with Complete Graphs</title>
-      <link>https://arxiv.org/abs/2611.19835</link>
-      <guid isPermaLink="false">arxiv:2611.19835</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了图族与完全图作 join 后的饱和数与半饱和数，给出了 $\operatorname{sat}(n,K_t\vee\mathcal F)$ 的精确公式及极图刻画，并应用于 $K_t\vee\mathcal C_{\ge r}$ 和 $K_t\vee C_k$。<br/><br/>命中: extremal graph<br/><br/>Changqing Xu, Yan Yang, Junxue Zhang]]></description>
-    </item>
-    <item>
-      <title>On Win's Conjecture for Edge-Disjoint Perfect Matchings</title>
-      <link>https://arxiv.org/abs/2611.20093</link>
-      <guid isPermaLink="false">arxiv:2611.20093</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了对于充分大的偶数 $n$，在 Win 的度和条件下，图 $G$ 包含 $\lfloor k/2\rfloor$ 个两两边不相交的 Hamilton cycles，并在 $k$ 为奇数时附加一个与之边不相交的 perfect matching，从而对充分大的偶数 $n$ 确认了 Win 的猜想。<br/><br/>命中: Hamilton cycle, threshold<br/><br/>Yufei Chang, Yangyang Cheng, Zhilan Wang, Shuo Wei]]></description>
     </item>
   </channel>
 </rss>
