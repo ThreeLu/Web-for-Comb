@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T11:51:10+00:00",
-  "total_days": 131,
-  "total_matched": 1461,
+  "generated": "2026-12-08T13:30:17+00:00",
+  "total_days": 132,
+  "total_matched": 1501,
   "daily": [
     {
       "date": "2026-06-02",
@@ -657,20 +657,25 @@
       "date": "2026-12-07",
       "matched": 10,
       "fetched": 84
+    },
+    {
+      "date": "2026-12-08",
+      "matched": 40,
+      "fetched": 196
     }
   ],
   "keywords": [
     [
       "threshold",
-      346
+      359
     ],
     [
       "chromatic number",
-      182
+      186
     ],
     [
       "Cayley graph",
-      120
+      122
     ],
     [
       "Ramsey number",
@@ -678,27 +683,27 @@
     ],
     [
       "oriented",
-      101
+      102
     ],
     [
       "extremal graph",
-      96
+      101
     ],
     [
       "random graph",
-      89
+      92
     ],
     [
       "transversal",
-      65
+      68
     ],
     [
       "Turán number",
-      52
+      53
     ],
     [
       "Latin square",
-      47
+      48
     ],
     [
       "Hamilton cycle",
@@ -706,11 +711,11 @@
     ],
     [
       "oriented graph",
-      40
+      41
     ],
     [
       "Hamiltonicity",
-      35
+      36
     ],
     [
       "treewidth",
@@ -718,14 +723,14 @@
     ],
     [
       "Hamiltonian cycle",
-      29
-    ],
-    [
-      "supersaturation",
-      26
+      30
     ],
     [
       "Turán problem",
+      27
+    ],
+    [
+      "supersaturation",
       26
     ],
     [
@@ -753,12 +758,12 @@
       12
     ],
     [
-      "diagonal Ramsey",
-      10
+      "combinatorial design",
+      11
     ],
     [
-      "combinatorial design",
-      9
+      "diagonal Ramsey",
+      10
     ],
     [
       "block design",
@@ -829,6 +834,10 @@
       4
     ],
     [
+      "pancyclic",
+      4
+    ],
+    [
       "hypergraph regularity",
       3
     ],
@@ -855,16 +864,12 @@
     [
       "Hamilton decomposition",
       3
-    ],
-    [
-      "pancyclic",
-      3
     ]
   ],
   "authors": [
     [
       "Hong Liu",
-      20
+      21
     ],
     [
       "Benny Sudakov",
@@ -872,7 +877,11 @@
     ],
     [
       "Andrey Kupavskii",
-      8
+      11
+    ],
+    [
+      "Peter Keevash",
+      7
     ],
     [
       "Zach Hunter",
@@ -883,7 +892,11 @@
       6
     ],
     [
-      "Peter Keevash",
+      "Marcelo Campos",
+      6
+    ],
+    [
+      "Rajko Nenadov",
       6
     ],
     [
@@ -891,15 +904,15 @@
       5
     ],
     [
-      "Marcelo Campos",
-      5
-    ],
-    [
-      "Rajko Nenadov",
-      5
+      "Noga Alon",
+      4
     ],
     [
       "Matthew Kwan",
+      4
+    ],
+    [
+      "Casey Tompkins",
       4
     ],
     [
@@ -915,15 +928,15 @@
       4
     ],
     [
-      "Noga Alon",
-      3
-    ],
-    [
-      "Casey Tompkins",
-      3
-    ],
-    [
       "Nemanja Draganić",
+      3
+    ],
+    [
+      "Robert Morris",
+      3
+    ],
+    [
+      "Patrick Morris",
       3
     ],
     [
@@ -931,12 +944,8 @@
       3
     ],
     [
-      "Robert Morris",
-      2
-    ],
-    [
-      "Patrick Morris",
-      2
+      "Jaehoon Kim",
+      3
     ],
     [
       "Wojciech Samotij",
@@ -955,7 +964,7 @@
       2
     ],
     [
-      "Jaehoon Kim",
+      "Oliver Riordan",
       2
     ],
     [
@@ -976,10 +985,6 @@
     ],
     [
       "Allan Lo",
-      1
-    ],
-    [
-      "Oliver Riordan",
       1
     ],
     [
