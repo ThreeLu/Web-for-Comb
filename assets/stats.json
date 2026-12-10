@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T15:10:36+00:00",
-  "total_days": 133,
-  "total_matched": 1519,
+  "generated": "2026-12-10T17:02:04+00:00",
+  "total_days": 134,
+  "total_matched": 1533,
   "daily": [
     {
       "date": "2026-06-02",
@@ -667,28 +667,33 @@
       "date": "2026-12-09",
       "matched": 18,
       "fetched": 91
+    },
+    {
+      "date": "2026-12-10",
+      "matched": 14,
+      "fetched": 87
     }
   ],
   "keywords": [
     [
       "threshold",
-      366
+      370
     ],
     [
       "chromatic number",
-      188
+      191
     ],
     [
       "Cayley graph",
-      122
+      124
     ],
     [
       "Ramsey number",
-      106
+      108
     ],
     [
       "oriented",
-      104
+      105
     ],
     [
       "extremal graph",
@@ -696,11 +701,11 @@
     ],
     [
       "random graph",
-      93
+      94
     ],
     [
       "transversal",
-      68
+      69
     ],
     [
       "Turán number",
@@ -823,6 +828,10 @@
       5
     ],
     [
+      "graph removal lemma",
+      5
+    ],
+    [
       "semi-random",
       4
     ],
@@ -832,10 +841,6 @@
     ],
     [
       "Dirac-type",
-      4
-    ],
-    [
-      "graph removal lemma",
       4
     ],
     [
@@ -893,11 +898,11 @@
       7
     ],
     [
-      "Richard Montgomery",
-      6
+      "Marcelo Campos",
+      7
     ],
     [
-      "Marcelo Campos",
+      "Richard Montgomery",
       6
     ],
     [
