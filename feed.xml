@@ -5,8 +5,85 @@
     <link>https://threelu.github.io/Web-for-Comb/</link>
     <description>每日匹配的组合数学与图论 arXiv 新论文（含中文 TL;DR）。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:02:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:27:04 +0000</lastBuildDate>
     <atom:link href="https://threelu.github.io/Web-for-Comb/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Binary words avoiding the fourth Zimin pattern: the exact threshold $f(4,2)=18615$</title>
+      <link>https://arxiv.org/abs/2612.15624</link>
+      <guid isPermaLink="false">arxiv:2612.15624</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文确定了二元字母表上避免第四 Zimin pattern $Z_4$ 的最长词长度，证明 $f(4,2)=18615$。<br/><br/>命中: threshold<br/><br/>Mikhail Gruznov]]></description>
+    </item>
+    <item>
+      <title>Cut-and-merge constructions for graphs with small local antimagic (total) chromatic number II: Graphs with pendant vertices</title>
+      <link>https://arxiv.org/abs/2612.16288</link>
+      <guid isPermaLink="false">arxiv:2612.16288</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文利用带部分全标号的路径集合，构造了多类含悬挂点的连通与非连通图，使其局部反魔全色数 $\chi_{lat}(G)=3$（二部情形下至多为 $3$），并由此得到与 $K_1$ 的 join 的局部反魔色数为 $4$。<br/><br/>命中: chromatic number<br/><br/>Gee-Choon Lau]]></description>
+    </item>
+    <item>
+      <title>Spreads of degrees in maximal $d$-degenerate graphs</title>
+      <link>https://arxiv.org/abs/2612.16300</link>
+      <guid isPermaLink="false">arxiv:2612.16300</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文精确确定了所有极大 $d$-degenerate 图在阶数 $n$ 上度差不超过 $k$ 的最大顶点集的最小可能大小 $\operatorname{MD}(n,d,k)$，并给出了渐近极值构造与阈值。<br/><br/>命中: extremal graph, threshold<br/><br/>Yair Caro, Christina Zarb]]></description>
+    </item>
+    <item>
+      <title>The Albertson-Turán problem and degree-monotone paths</title>
+      <link>https://arxiv.org/abs/2612.16388</link>
+      <guid isPermaLink="false">arxiv:2612.16388</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了两个密切相关的 Turán 型极值问题：色约束的 Albertson-Turán 函数 $AT_r(n,s)$ 和度单调路径的极值函数 $g(n,r+1)$，证明了对于固定 $r$ 和 $s=o(n^2)$，当 $n$ 充分大时两者相等，且等于 $\binom{n}{2} - Q_r(n)$。<br/><br/>命中: Turán problem, Turán number, threshold<br/><br/>Yair Caro, Zsolt Tuza]]></description>
+    </item>
+    <item>
+      <title>Complementary spectral extremals for weighted joins</title>
+      <link>https://arxiv.org/abs/2612.16427</link>
+      <guid isPermaLink="false">arxiv:2612.16427</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了加权联图的互补谱极值问题，确定了平衡图及其补图的邻接谱半径之和的尖锐上界，并刻画了极值图对。<br/><br/>命中: threshold<br/><br/>Xianhao Meng, Yuwan Zhang, Zhiyuan Zhang]]></description>
+    </item>
+    <item>
+      <title>Hamiltonicity of 2-tough chordal graphs</title>
+      <link>https://arxiv.org/abs/2612.16583</link>
+      <guid isPermaLink="false">arxiv:2612.16583</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了每个阶至少为三的 2-tough chordal graph 是 hamiltonian-connected 的，从而回答了 Bauer、Broersma 和 Schmeichel 在 2002 年提出的问题，并确认了 Huang 的猜想；作为推论，还证明了每个阶至少为三的 2-tough graph 是 fractionally hamiltonian 的，解决了 Scheinerman 和 Ullman 在 1997 年提出的猜想。<br/><br/>命中: Hamiltonicity<br/><br/>Na Chen, Yurui Tang]]></description>
+    </item>
+    <item>
+      <title>Improved Constructions for Ramsey Multiplicities</title>
+      <link>https://arxiv.org/abs/2612.16697</link>
+      <guid isPermaLink="false">arxiv:2612.16697</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文通过引入新的随机化构造方法，改进了 Ramsey multiplicity 常数 $c_4$ 和 $c_5$ 的已知上界，分别得到 $c_4 &lt; 0.030139$ 和 $c_5 &lt; 0.001652$。<br/><br/>命中: Ramsey multiplicity, random graph, Cayley graph<br/><br/>Chaim Even-Zohar, Noam Feinstein]]></description>
+    </item>
+    <item>
+      <title>Spectral radius and connected regular factors of graphs</title>
+      <link>https://arxiv.org/abs/2612.17025</link>
+      <guid isPermaLink="false">arxiv:2612.17025</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文给出了谱半径的尖锐下界，保证阶为 $n$ 且最小度至少为 $k$ 的图包含连通的 $k$-因子，当 $k\geq3$ 且 $n\geq\max\{3k^{2}+10k,500\}$ 时。<br/><br/>命中: Hamilton cycle<br/><br/>Xinying Tang, Wenqian Zhang]]></description>
+    </item>
+    <item>
+      <title>Two-distance embeddings in $\mathbb{R}^d$ with fixed clique covering number</title>
+      <link>https://arxiv.org/abs/2612.17329</link>
+      <guid isPermaLink="false">arxiv:2612.17329</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文引入了函数 $\dim_2(\{n_1, \dots, n_c\})$，用于给出具有固定团覆盖数和团大小的图在 $\mathbb{R}^d$ 中两距离嵌入的最小维数，并给出了该函数的若干界以及与组合设计问题的联系。<br/><br/>命中: combinatorial design<br/><br/>Roman Pervutinskiy, Oleg R. Musin]]></description>
+    </item>
+    <item>
+      <title>Primitive-Product Circular Permutations over Finite Fields: The Shifts Minus One and Plus One in Sun's Conjecture</title>
+      <link>https://arxiv.org/abs/2612.16111</link>
+      <guid isPermaLink="false">arxiv:2612.16111</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了对于所有阶 $q &gt; 7$ 的有限域 $\mathbb{F}_q$，存在 $\mathbb{F}_q^*$ 的循环排列 $(a_1,\dots,a_{q-1})$ 和 $(b_1,\dots,b_{q-1})$ 使得每个 $a_i a_{i+1} - 1$ 和 $b_i b_{i+1} + 1$ 都是本原元，从而解决了 Sun 猜想中位移为 $-1$ 和 $+1$ 的两个情形。<br/><br/>命中: Hamiltonian cycle, threshold<br/><br/>Sai Smaran S B]]></description>
+    </item>
+    <item>
+      <title>Strong convergence of the degree regular block model by the polynomial method</title>
+      <link>https://arxiv.org/abs/2612.17118</link>
+      <guid isPermaLink="false">arxiv:2612.17118</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了 degree regular block model (DRBM) 的置换矩阵在正交补空间上强收敛于自由群的正则表示与记录颜色结构的 Koopman 表示的直和，并利用多项式方法给出了邻接矩阵谱的一阶修正及第二特征值的上界。<br/><br/>命中: random graph<br/><br/>Lewis Bowen]]></description>
+    </item>
     <item>
       <title>Cartesian products, shift automorphisms and hom-idempotence</title>
       <link>https://arxiv.org/abs/2612.14044</link>
@@ -1329,83 +1406,6 @@
       <guid isPermaLink="false">arxiv:2611.32366</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[本文证明了对于立方自由阶的有限阿贝尔群上的 Cayley 图同构问题，在满足完全正规块系统序列的条件下，可以归约到其 Sylow 子群上的相应问题，从而肯定回答了 Dobson 提出的问题。<br/><br/>命中: Cayley graph<br/><br/>Tingzeng Wu, Liang Qin, Yong Yu, Xing Gao]]></description>
-    </item>
-    <item>
-      <title>On some off-diagonal hypergraph Ramsey problems</title>
-      <link>https://arxiv.org/abs/2611.32594</link>
-      <guid isPermaLink="false">arxiv:2611.32594</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文给出了 Fox 和 He 关于 $3$-uniform Ramsey 数 $r_3(K_4^-, K_n) \geq 2^{\Omega(n \log n)}$ 的一个新的简短证明，并推广到更高一致性的若干扩展问题。<br/><br/>命中: Ramsey number, @Cosmin Pohoata<br/><br/>Eion Mulrenin, Cosmin Pohoata]]></description>
-    </item>
-    <item>
-      <title>Erdős Distance Results for $k$-Degenerate Graphs with $m$ Edges</title>
-      <link>https://arxiv.org/abs/2611.32669</link>
-      <guid isPermaLink="false">arxiv:2611.32669</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了对于 $k$-退化图 $G$，在 $\mathbb{R}^d$ ($d \ge \max(2k,3)$) 中，由 $N$ 个点确定的边距离向量个数至少为 $N^{m/(d-1)-\varepsilon}$，其中 $m$ 是边数。<br/><br/>命中: threshold<br/><br/>Luv Barnwal, Yuda Chen, Eon Lee, Eyvindur Palsson, Braiden Pulver, Steven Senger]]></description>
-    </item>
-    <item>
-      <title>The majority game chromatic number for dense random graphs</title>
-      <link>https://arxiv.org/abs/2611.32746</link>
-      <guid isPermaLink="false">arxiv:2611.32746</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了对于任意固定的 $2/3&lt;p&lt;1$，Erdős--Rényi 随机图 $G_{n,p}$ 的 majority game chromatic number 以高概率等于 $3$。<br/><br/>命中: random graph, chromatic number<br/><br/>Stijn Cambie, Annika Heckel, Brahadeesh Sankarnarayanan, Gabriëlle Zwaneveld]]></description>
-    </item>
-    <item>
-      <title>Spanning cyclability of split graphs</title>
-      <link>https://arxiv.org/abs/2611.32794</link>
-      <guid isPermaLink="false">arxiv:2611.32794</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了若干关于 $K_{1,3}$-free 和 $\{K_{1,4}, K_{1,4}+e\}$-free split graphs 的连通度条件下 $k$-spanning cyclability 与 $k$-edge spanning cyclability 的充分条件，推广了这些图类上已有的 Hamilton 性质结果。<br/><br/>命中: Hamiltonian cycle<br/><br/>Jingfan Zai, Wenjing Lv, Eminjan Sabir]]></description>
-    </item>
-    <item>
-      <title>Undershoot of h-fold sumsets: Apéry spectra, similar ordering and the three-distance theorem</title>
-      <link>https://arxiv.org/abs/2611.33046</link>
-      <guid isPermaLink="false">arxiv:2611.33046</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文研究了有限集合 $A_0$ 的 $h$-重和集 $hA_0$ 在目标 $T$ 下的 undershoot 总量，刻画了其随 $h$ 变化的渐近极限、达到方式，并联系到 Apéry 谱、相似排序与 three-distance theorem。<br/><br/>命中: threshold<br/><br/>Prashant Chaudhary, Kapil Khandelwal]]></description>
-    </item>
-    <item>
-      <title>Efficient reconfiguration, polynomial decompositions and approximate counting</title>
-      <link>https://arxiv.org/abs/2611.33120</link>
-      <guid isPermaLink="false">arxiv:2611.33120</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[论文证明了多项式分解引理，并利用它研究平面格区域上保持线和的整数赋值重配置问题，进而应用于近似计数。<br/><br/>命中: Latin square, @Peter Keevash<br/><br/>Peter Keevash, Jeck Lim]]></description>
-    </item>
-    <item>
-      <title>Dominoes tiling a common figure</title>
-      <link>https://arxiv.org/abs/2611.33154</link>
-      <guid isPermaLink="false">arxiv:2611.33154</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[论文证明了对于任意有限多个 domino（$\mathbb{Z}^2$ 中的二元子集），存在一个有限非空集合 $B\subset\mathbb{Z}^2$，使得 $B$ 可以分别被每个 domino 的平移副本划分。<br/><br/>命中: @Peter Keevash<br/><br/>Peter Keevash, Jeck Lim]]></description>
-    </item>
-    <item>
-      <title>Temporal Inhomogeneous Random Graphs</title>
-      <link>https://arxiv.org/abs/2611.32717</link>
-      <guid isPermaLink="false">arxiv:2611.32717</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文将 Burova–Lugosi–Perarnau 关于 temporal stochastic block model 的结果推广到基于 graphon 的 inhomogeneous random graphs，在连接概率为 $\log n/n$ 的稀疏区域研究由随机时间戳边序诱导的 increasing paths 的可达集大小及最长/最短 increasing path 长度。<br/><br/>命中: random graph<br/><br/>Sofiya Burova, Francisco Calvillo]]></description>
-    </item>
-    <item>
-      <title>The tower transition in majority bootstrap percolation</title>
-      <link>https://arxiv.org/abs/2611.33087</link>
-      <guid isPermaLink="false">arxiv:2611.33087</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[论文研究了在 $d$ 维环面 $\mathbb{Z}_n^d$ 上多数 bootstrap percolation 的临界密度，揭示了临界密度与塔函数 $H(n)$（满足 $2 \uparrow\uparrow H(n) \ge n$ 的最小 $h$）之间的精确关系，并给出了当 $H(n)/d \to \rho$ 时的极限密度 $(1-\rho)/(2-\rho)$。<br/><br/>命中: bootstrap percolation<br/><br/>Vyacheslav Koval, Yuval Peres]]></description>
-    </item>
-    <item>
-      <title>Sparse Additive Spanners and the Cost Spectra of Group Actions</title>
-      <link>https://arxiv.org/abs/2611.32607</link>
-      <guid isPermaLink="false">arxiv:2611.32607</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文研究了Cayley图的稀疏加性spanner，通过不变随机生成子图在保持顶点集且距离增加不超过固定加性常数的条件下，探讨了平均度可达到的最小值，并引入了群作用的成本谱概念。<br/><br/>命中: Cayley graph<br/><br/>Itai Benjamini]]></description>
-    </item>
-    <item>
-      <title>Enumerative Chromatic Choosability of Complete Multipartite Graphs with Small Partite Sets</title>
-      <link>https://arxiv.org/abs/2611.28340</link>
-      <guid isPermaLink="false">arxiv:2611.28340</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了完全多部图 $K_{2*m}$ 的枚举色可选性，证明了 $K_{2*3}$ 和 $K_{2*4}$ 是弱枚举色可选的，并给出了某些完全图 join 的弱枚举色可选性结果。<br/><br/>命中: chromatic number, list coloring<br/><br/>Sarah Allred, Joseph T. Brown, Devin Dickinson, H. C. Fritz, Aiden McCain, Jeffrey A. Mudrock, Daniel Smith, Morgan Taylor, Benjamin Whatley]]></description>
     </item>
   </channel>
 </rss>
