@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T18:27:04+00:00",
-  "total_days": 135,
-  "total_matched": 1544,
+  "generated": "2026-12-14T17:46:06+00:00",
+  "total_days": 136,
+  "total_matched": 1557,
   "daily": [
     {
       "date": "2026-06-02",
@@ -677,40 +677,45 @@
       "date": "2026-12-11",
       "matched": 11,
       "fetched": 92
+    },
+    {
+      "date": "2026-12-14",
+      "matched": 13,
+      "fetched": 89
     }
   ],
   "keywords": [
     [
       "threshold",
-      375
+      377
     ],
     [
       "chromatic number",
-      192
+      193
     ],
     [
       "Cayley graph",
-      125
+      126
     ],
     [
       "Ramsey number",
-      108
+      110
     ],
     [
       "oriented",
-      105
+      108
     ],
     [
       "extremal graph",
-      103
+      104
     ],
     [
       "random graph",
-      96
+      97
     ],
     [
       "transversal",
-      69
+      70
     ],
     [
       "Turán number",
@@ -778,7 +783,7 @@
     ],
     [
       "diagonal Ramsey",
-      11
+      12
     ],
     [
       "block design",
@@ -797,20 +802,20 @@
       8
     ],
     [
+      "additive combinatorics",
+      8
+    ],
+    [
+      "regularity lemma",
+      8
+    ],
+    [
       "bootstrap percolation",
       8
     ],
     [
       "extremal combinatorics",
       8
-    ],
-    [
-      "additive combinatorics",
-      7
-    ],
-    [
-      "regularity lemma",
-      7
     ],
     [
       "tight Hamilton cycle",
