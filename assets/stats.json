@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T17:46:06+00:00",
-  "total_days": 136,
-  "total_matched": 1557,
+  "generated": "2026-12-15T21:55:39+00:00",
+  "total_days": 137,
+  "total_matched": 1593,
   "daily": [
     {
       "date": "2026-06-02",
@@ -682,32 +682,37 @@
       "date": "2026-12-14",
       "matched": 13,
       "fetched": 89
+    },
+    {
+      "date": "2026-12-15",
+      "matched": 36,
+      "fetched": 226
     }
   ],
   "keywords": [
     [
       "threshold",
-      377
+      387
     ],
     [
       "chromatic number",
-      193
+      197
     ],
     [
       "Cayley graph",
-      126
+      128
     ],
     [
       "Ramsey number",
-      110
+      115
     ],
     [
       "oriented",
-      108
+      112
     ],
     [
       "extremal graph",
-      104
+      106
     ],
     [
       "random graph",
@@ -715,23 +720,23 @@
     ],
     [
       "transversal",
-      70
+      71
     ],
     [
       "Turán number",
-      55
-    ],
-    [
-      "Hamilton cycle",
-      50
+      56
     ],
     [
       "Latin square",
-      48
+      51
+    ],
+    [
+      "Hamilton cycle",
+      51
     ],
     [
       "oriented graph",
-      42
+      44
     ],
     [
       "Hamiltonicity",
@@ -739,11 +744,11 @@
     ],
     [
       "treewidth",
-      34
+      36
     ],
     [
       "Hamiltonian cycle",
-      31
+      32
     ],
     [
       "Turán problem",
@@ -759,7 +764,7 @@
     ],
     [
       "list coloring",
-      18
+      19
     ],
     [
       "Ramsey theory",
@@ -778,15 +783,19 @@
       13
     ],
     [
+      "diagonal Ramsey",
+      13
+    ],
+    [
       "combinatorial design",
       12
     ],
     [
-      "diagonal Ramsey",
-      12
+      "block design",
+      10
     ],
     [
-      "block design",
+      "probabilistic method",
       9
     ],
     [
@@ -796,10 +805,6 @@
     [
       "container method",
       9
-    ],
-    [
-      "probabilistic method",
-      8
     ],
     [
       "additive combinatorics",
@@ -838,6 +843,14 @@
       5
     ],
     [
+      "Ramsey multiplicity",
+      5
+    ],
+    [
+      "Dirac-type",
+      5
+    ],
+    [
       "graph removal lemma",
       5
     ],
@@ -850,11 +863,7 @@
       4
     ],
     [
-      "Ramsey multiplicity",
-      4
-    ],
-    [
-      "Dirac-type",
+      "rainbow matching",
       4
     ],
     [
@@ -878,10 +887,6 @@
       3
     ],
     [
-      "rainbow matching",
-      3
-    ],
-    [
       "Hamilton decomposition",
       3
     ]
@@ -889,7 +894,7 @@
   "authors": [
     [
       "Hong Liu",
-      21
+      22
     ],
     [
       "Benny Sudakov",
@@ -948,6 +953,10 @@
       4
     ],
     [
+      "Jaehoon Kim",
+      4
+    ],
+    [
       "Nemanja Draganić",
       3
     ],
@@ -961,10 +970,6 @@
     ],
     [
       "Jacob Fox",
-      3
-    ],
-    [
-      "Jaehoon Kim",
       3
     ],
     [
