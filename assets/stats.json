@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T21:55:39+00:00",
-  "total_days": 137,
-  "total_matched": 1593,
+  "generated": "2026-12-16T13:37:43+00:00",
+  "total_days": 138,
+  "total_matched": 1613,
   "daily": [
     {
       "date": "2026-06-02",
@@ -687,64 +687,69 @@
       "date": "2026-12-15",
       "matched": 36,
       "fetched": 226
+    },
+    {
+      "date": "2026-12-16",
+      "matched": 20,
+      "fetched": 121
     }
   ],
   "keywords": [
     [
       "threshold",
-      387
+      389
     ],
     [
       "chromatic number",
-      197
+      200
     ],
     [
       "Cayley graph",
-      128
+      129
     ],
     [
       "Ramsey number",
-      115
+      121
     ],
     [
       "oriented",
-      112
+      113
     ],
     [
       "extremal graph",
-      106
+      107
     ],
     [
       "random graph",
-      97
+      98
     ],
     [
       "transversal",
-      71
+      72
     ],
     [
       "Turán number",
-      56
+      59
+    ],
+    [
+      "Hamilton cycle",
+      53
     ],
     [
       "Latin square",
       51
     ],
     [
-      "Hamilton cycle",
-      51
+      "oriented graph",
+      45
     ],
     [
-      "oriented graph",
-      44
+      "treewidth",
+      37
     ],
     [
       "Hamiltonicity",
       37
-    ],
-    [
-      "treewidth",
-      36
     ],
     [
       "Hamiltonian cycle",
@@ -752,7 +757,7 @@
     ],
     [
       "Turán problem",
-      28
+      29
     ],
     [
       "supersaturation",
@@ -760,7 +765,7 @@
     ],
     [
       "generalized Turán",
-      19
+      20
     ],
     [
       "list coloring",
@@ -827,6 +832,10 @@
       7
     ],
     [
+      "multicolour Ramsey",
+      6
+    ],
+    [
       "induced Ramsey",
       6
     ],
@@ -837,10 +846,6 @@
     [
       "Steiner triple system",
       6
-    ],
-    [
-      "multicolour Ramsey",
-      5
     ],
     [
       "Ramsey multiplicity",
@@ -867,6 +872,10 @@
       4
     ],
     [
+      "Hamilton decomposition",
+      4
+    ],
+    [
       "resilience",
       4
     ],
@@ -885,10 +894,6 @@
     [
       "rainbow Turán",
       3
-    ],
-    [
-      "Hamilton decomposition",
-      3
     ]
   ],
   "authors": [
@@ -902,7 +907,7 @@
     ],
     [
       "Andrey Kupavskii",
-      11
+      12
     ],
     [
       "Peter Keevash",
@@ -929,6 +934,10 @@
       5
     ],
     [
+      "Jaehoon Kim",
+      5
+    ],
+    [
       "Noga Alon",
       4
     ],
@@ -950,10 +959,6 @@
     ],
     [
       "Luke Postle",
-      4
-    ],
-    [
-      "Jaehoon Kim",
       4
     ],
     [
