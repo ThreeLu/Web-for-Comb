@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-16T13:37:43+00:00",
-  "total_days": 138,
-  "total_matched": 1613,
+  "generated": "2026-12-17T08:40:43+00:00",
+  "total_days": 139,
+  "total_matched": 1633,
   "daily": [
     {
       "date": "2026-06-02",
@@ -692,40 +692,45 @@
       "date": "2026-12-16",
       "matched": 20,
       "fetched": 121
+    },
+    {
+      "date": "2026-12-17",
+      "matched": 20,
+      "fetched": 120
     }
   ],
   "keywords": [
     [
       "threshold",
-      389
+      395
     ],
     [
       "chromatic number",
-      200
+      203
     ],
     [
       "Cayley graph",
-      129
+      131
     ],
     [
       "Ramsey number",
-      121
+      123
     ],
     [
       "oriented",
-      113
+      115
     ],
     [
       "extremal graph",
-      107
+      108
     ],
     [
       "random graph",
-      98
+      101
     ],
     [
       "transversal",
-      72
+      73
     ],
     [
       "Turán number",
@@ -733,7 +738,7 @@
     ],
     [
       "Hamilton cycle",
-      53
+      54
     ],
     [
       "Latin square",
@@ -745,19 +750,19 @@
     ],
     [
       "treewidth",
-      37
+      38
     ],
     [
       "Hamiltonicity",
-      37
+      38
     ],
     [
       "Hamiltonian cycle",
-      32
+      33
     ],
     [
       "Turán problem",
-      29
+      30
     ],
     [
       "supersaturation",
@@ -780,15 +785,15 @@
       14
     ],
     [
+      "diagonal Ramsey",
+      14
+    ],
+    [
       "Hamilton path",
       13
     ],
     [
       "hitting time",
-      13
-    ],
-    [
-      "diagonal Ramsey",
       13
     ],
     [
@@ -804,16 +809,16 @@
       9
     ],
     [
+      "additive combinatorics",
+      9
+    ],
+    [
       "Lovász local lemma",
       9
     ],
     [
       "container method",
       9
-    ],
-    [
-      "additive combinatorics",
-      8
     ],
     [
       "regularity lemma",
@@ -860,15 +865,15 @@
       5
     ],
     [
+      "rainbow matching",
+      5
+    ],
+    [
       "semi-random",
       4
     ],
     [
       "graph minor",
-      4
-    ],
-    [
-      "rainbow matching",
       4
     ],
     [
