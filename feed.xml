@@ -5,8 +5,183 @@
     <link>https://threelu.github.io/Web-for-Comb/</link>
     <description>每日匹配的组合数学与图论 arXiv 新论文（含中文 TL;DR）。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:40:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:34:34 +0000</lastBuildDate>
     <atom:link href="https://threelu.github.io/Web-for-Comb/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Perfect rhythmic tilings</title>
+      <link>https://arxiv.org/abs/2612.27446</link>
+      <guid isPermaLink="false">arxiv:2612.27446</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了对于任意固定 $k\ge 2$，当 $n$ 充分大时存在完美节奏平铺（perfect rhythmic tiling），即把 $\{1,\ldots,kn\}$ 划分为 $n$ 条长度为 $k$、公差互异的等差数列，并刻画了可行公差集 $D$ 的充要条件。<br/><br/>命中: absorber<br/><br/>Hubert Grochowski, Jarosław Grytczuk, Jakub Przybyło]]></description>
+    </item>
+    <item>
+      <title>Exact values and extremal colorings for the three-color off-diagonal generalized Schur numbers S(3; 2, 2, k)</title>
+      <link>https://arxiv.org/abs/2612.27463</link>
+      <guid isPermaLink="false">arxiv:2612.27463</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文确定了三色非对角广义 Schur 数 $S(3;2,2,k)$ 的精确值，并完整分类与计数了所有极值着色，同时研究了保持阈值或极值着色所需的最少测试数。<br/><br/>命中: threshold<br/><br/>Tanbir Ahmed, Luis Boza, M. Pastora Revuelta]]></description>
+    </item>
+    <item>
+      <title>The maximum chromatic number of $(P_6,K_4)$-free graphs</title>
+      <link>https://arxiv.org/abs/2612.27523</link>
+      <guid isPermaLink="false">arxiv:2612.27523</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文借助计算机证明每个不含诱导 $P_6$ 且不含 $K_4$ 的图都是 $7$-可着色的，并构造了一个 $61$ 个顶点的 $(P_6,K_4)$-free 图说明该界是最优的。<br/><br/>命中: chromatic number<br/><br/>Jakub Zabrzeski]]></description>
+    </item>
+    <item>
+      <title>Clique--Turán Joins: Spectral Extremality and the Icosahedron Problem</title>
+      <link>https://arxiv.org/abs/2612.27529</link>
+      <guid isPermaLink="false">arxiv:2612.27529</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[证明了若 clique–Turán join $K_k\vee T_p(n-k)$ 是 $\mathcal{F}$-free 且边极值，则它也是唯一的谱极值图，并解决了 icosahedron 的谱极值问题。<br/><br/>命中: extremal graph<br/><br/>Amir Hossein Nokhodkar]]></description>
+    </item>
+    <item>
+      <title>The Aldous property for normal Cayley graphs on symmetric groups defined by support sizes</title>
+      <link>https://arxiv.org/abs/2612.27624</link>
+      <guid isPermaLink="false">arxiv:2612.27624</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了由支撑大小集合 $I$ 定义的对称群 $S_n$ 上 normal Cayley 图 $\mathrm{Cay}(S_n,\Supp_n(I))$ 的第二大特征值 $\Lambda(I)$，并刻画了其由不可约表示 $\rho_{(n-1,1)}$ 或 $\rho_{(n-3,3)}$ 达到的条件及 Aldous property。<br/><br/>命中: Cayley graph<br/><br/>Chenhui Lv, Sanming Zhou]]></description>
+    </item>
+    <item>
+      <title>Cayley graphs of cyclic groups and monogenic semigroups</title>
+      <link>https://arxiv.org/abs/2612.27787</link>
+      <guid isPermaLink="false">arxiv:2612.27787</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究 Cayley 有向图的广义换色同构，并将其应用于有限单生成半群，刻画了循环群、有限群及单生成半群上 Cayley 图的换色同构条件，并给出连接子集计数公式。<br/><br/>命中: Cayley graph<br/><br/>Lu Li, Yong Shao, Lingli Zeng]]></description>
+    </item>
+    <item>
+      <title>Correspondence colourings of dense random graphs</title>
+      <link>https://arxiv.org/abs/2612.27872</link>
+      <guid isPermaLink="false">arxiv:2612.27872</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了稠密随机图 $G(n,p)$（固定 $0&lt;p&lt;1$）的 correspondence chromatic number 以高概率为 $\Theta(n/\log n)$，从而确认了 Dvořák 与 Yepremyan 的猜想。<br/><br/>命中: random graph, chromatic number<br/><br/>Meng Chen, Ruifang Liu, Zhifei Yan]]></description>
+    </item>
+    <item>
+      <title>A Complete Hierarchy of Local Lemmas</title>
+      <link>https://arxiv.org/abs/2612.28048</link>
+      <guid isPermaLink="false">arxiv:2612.28048</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文通过将 independence polynomial 的删除递归展开为带记忆的游走，建立了一族收敛到 uniform Shearer threshold 的充分条件层级，并给出可终止的阈值逼近算法。<br/><br/>命中: threshold, Lovász local lemma<br/><br/>Dimitris Achlioptas, Konstantinos Kritahridis, Kostas Zampetakis]]></description>
+    </item>
+    <item>
+      <title>A proof of the Arratia-Bollobás-Sorkin conjecture on the interlace polynomial</title>
+      <link>https://arxiv.org/abs/2612.28130</link>
+      <guid isPermaLink="false">arxiv:2612.28130</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了 Arratia–Bollobás–Sorkin 关于 interlace polynomial 的猜想：$q_G(1)&gt;2^n/3$ 的取值恰为 $(2^n+2^{n-r})/3$（$r$ 为奇数，$1\le r\le n$），并刻画了所有达到这些值的图。<br/><br/>命中: threshold<br/><br/>Dongxu Li, Qi Yan]]></description>
+    </item>
+    <item>
+      <title>An Asymptotic Form of Sundaram's Conjecture</title>
+      <link>https://arxiv.org/abs/2612.28218</link>
+      <guid isPermaLink="false">arxiv:2612.28218</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文对 Sundaram 猜想 $S_\lambda(\mu)\geq 0$ 给出渐近证明：证明 hook row $h_n=(2,1^{n-2})$ 的严格正性、远离边界条带时 $S_\lambda(\mu)/f^\lambda$ 的一致正下界，以及边界条带中部分和严格支配 hook row，从而对充分大的 $n$ 证明该猜想。<br/><br/>命中: threshold<br/><br/>Lijie Yang]]></description>
+    </item>
+    <item>
+      <title>Edge Geodesic Transversal of Cylinder and Toroidal Grids</title>
+      <link>https://arxiv.org/abs/2612.28229</link>
+      <guid isPermaLink="false">arxiv:2612.28229</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文引入 Edge Geodesic Transversal Lemma 给出 $g_{te}(G)$ 的下界，并据此完全确定 cylinder graphs 与 toroidal grids 的 edge geodesic transversal number。<br/><br/>命中: transversal<br/><br/>R. Prabha, B. Sandhiya, Paul Manuel]]></description>
+    </item>
+    <item>
+      <title>Alon's conjecture on biclique partitions of random graphs</title>
+      <link>https://arxiv.org/abs/2612.28297</link>
+      <guid isPermaLink="false">arxiv:2612.28297</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了随机图 $G(n,p)$ 的 biclique partition 数 $\tau(G)$ 满足 $n-\tau(G(n,p))=\Theta(\log n)$ w.h.p.，从而解决了 Alon 关于 $n-\tau(G)$ 与独立数同阶的猜想。<br/><br/>命中: random graph<br/><br/>Zijian Deng, Qinfei Tang, Caihong Yang]]></description>
+    </item>
+    <item>
+      <title>Spectral Turán Problems for $3$-Uniform Hypergraphs without Berge-$C_3$ and Berge-$K_{s,t}$</title>
+      <link>https://arxiv.org/abs/2612.28353</link>
+      <guid isPermaLink="false">arxiv:2612.28353</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了不含 Berge-$C_3$ 和 Berge-$K_{s,t}$ 的 $n$ 顶点 $3$-uniform hypergraphs 的 spectral Turán 问题，确定了 $s=2$ 时的精确最大 spectral radius，并给出了 $s\ge3$ 时的上下界。<br/><br/>命中: Turán problem, Turán number<br/><br/>Chuan-Ming She, Yi-Zheng Fan, Ying-Ying Tan]]></description>
+    </item>
+    <item>
+      <title>Cartesian products of high dimension are Hamiltonian</title>
+      <link>https://arxiv.org/abs/2612.28690</link>
+      <guid isPermaLink="false">arxiv:2612.28690</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[证明了当 Cartesian product 的维数相对于底图规模足够大时，正则图的 Cartesian product 必然包含 Hamilton cycle。<br/><br/>命中: Hamilton cycle, Hamiltonicity<br/><br/>Anna Geisler]]></description>
+    </item>
+    <item>
+      <title>A linear threshold for embedding trees with few leaves in tournaments</title>
+      <link>https://arxiv.org/abs/2612.28847</link>
+      <guid isPermaLink="false">arxiv:2612.28847</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文改进了有向树嵌入 tournament 的线性阈值：证明当 $n\ge Ck$（$C$ 为绝对常数）时 $u(T)\le n+k-2$，并给出含 $\ell$ 叶、最大度 $o(k)$ 的子树时 $u(T)\le n+k-\ell+o(k)$ 的渐近界及近等号必要条件。<br/><br/>命中: oriented, threshold<br/><br/>Gengtao Liu, Yunshu Gao]]></description>
+    </item>
+    <item>
+      <title>Cluster-tilted polytopes</title>
+      <link>https://arxiv.org/abs/2612.28896</link>
+      <guid isPermaLink="false">arxiv:2612.28896</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[给定凸多边形的三角剖分 $T$，作者构造了一个三维多面体，其三角剖分与 $T$ 的 quiver 的 maximal green sequences 的等价类一一对应，并证明了此前论文中的两个猜想。<br/><br/>命中: oriented<br/><br/>Nicholas J. Williams]]></description>
+    </item>
+    <item>
+      <title>Arc-disjoint Hamilton cycles and $k$-linkedness in digraphs of bounded independence number</title>
+      <link>https://arxiv.org/abs/2612.29004</link>
+      <guid isPermaLink="false">arxiv:2612.29004</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了有界独立数的强连通有向图在足够大的连通度下包含 $t$ 条弧不交的 Hamilton 圈，并且是 $k$-linked 的，从而解决了 Jackson–Ordaz 猜想及相关猜想。<br/><br/>命中: Hamilton cycle<br/><br/>Jia Zhou, Yunshu Gao]]></description>
+    </item>
+    <item>
+      <title>Prescribing color class sizes under an Ore-type degree condition</title>
+      <link>https://arxiv.org/abs/2612.29071</link>
+      <guid isPermaLink="false">arxiv:2612.29071</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文刻画了在 Ore 型度条件（每条边两端度数之和至多 $2k-1$）下，$n$ 顶点图可被预先指定的颜色类大小列表，并等价地刻画了可嵌入此类图的团的不交并。<br/><br/>命中: @Jaehoon Kim<br/><br/>Jaehoon Kim, Zimu Xiang]]></description>
+    </item>
+    <item>
+      <title>Universality of bounded degree transversal spanning trees and optimal spanners in Dirac-type temporal graphs</title>
+      <link>https://arxiv.org/abs/2612.29322</link>
+      <guid isPermaLink="false">arxiv:2612.29322</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文将 Komlós–Sárközy–Szemerédi 关于最小度 $\ge (1/2+o(1))n$ 的图中包含任意有界度生成树的结果推广到图族/时间图情形，证明带边标号 $\chi:E(T)\to[m]$ 的有界度树可在满足 $e\in G_{\chi(e)}$ 的条件下嵌入 $\bigcup_i G_i$，并给出有向版本及稠密时间图的最优 spanner。<br/><br/>命中: Dirac-type, transversal, @Candida Bowtell<br/><br/>Candida Bowtell, Natasha Morrison, Shannon Ogden]]></description>
+    </item>
+    <item>
+      <title>The Weisfeiler--Leman dimension of strongly regular graphs</title>
+      <link>https://arxiv.org/abs/2612.29404</link>
+      <guid isPermaLink="false">arxiv:2612.29404</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了阶为 $n$ 的 strongly regular graph 的 Weisfeiler--Leman dimension 为 $\Theta(\log n)$，即 $O(\log n)$ 维算法可识别所有此类图，且存在无穷多个 $n$ 使 $k=\Omega(\log n)$ 维算法无法区分某些非同构的 strongly regular graph。<br/><br/>命中: Latin square<br/><br/>Tomáš Novotný]]></description>
+    </item>
+    <item>
+      <title>Infinite sets with few differences</title>
+      <link>https://arxiv.org/abs/2612.27646</link>
+      <guid isPermaLink="false">arxiv:2612.27646</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[证明了满足 $d_*(A-A) \leq (2+\delta)d^*(A)$ 的无限集 $A \subseteq \mathbb{Z}^s$ 的定性最优结构定理。<br/><br/>命中: additive combinatorics<br/><br/>Joel Moreira, Akshat Mudgal]]></description>
+    </item>
+    <item>
+      <title>Distinct sums and arithmetic means of powers</title>
+      <link>https://arxiv.org/abs/2612.29376</link>
+      <guid isPermaLink="false">arxiv:2612.29376</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究幂集 $\{1^k,\dots,n^k\}$ 中满足 $B_k$ 性质（每个 $k$ 项和唯一确定加数）的子集大小，证明对每个固定 $k\ge2$ 有 $|A|\le n/(\log n)^{1-o_k(1)}$，并构造了关于 $x_1+\cdots+x_k=ky$ 仅有对角解的反例。<br/><br/>命中: @Cosmin Pohoata<br/><br/>André Hisatsuga, Rafael Miyazaki, Cosmin Pohoata, Channing Yang]]></description>
+    </item>
+    <item>
+      <title>Locality for modified two-neighbour bootstrap percolation</title>
+      <link>https://arxiv.org/abs/2612.27602</link>
+      <guid isPermaLink="false">arxiv:2612.27602</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了 $\mathbb Z^2$ 上 modified two-neighbour bootstrap percolation 模型中原点感染时间 $\tau$ 的精确渐近展开，给出 $\log \tau$ 的上下界并确定前两项常数 $\lambda_1=\pi^2/6$ 与 $\lambda_2=\sqrt{2+\sqrt2}/2$。<br/><br/>命中: bootstrap percolation<br/><br/>Ivailo Hartarsky, Christian Maura, Augusto Teixeira]]></description>
+    </item>
+    <item>
+      <title>Bootstrap percolation on Hamming graphs</title>
+      <link>https://arxiv.org/abs/2612.28216</link>
+      <guid isPermaLink="false">arxiv:2612.28216</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文确定了 Hamming 图 $K_q^{\square d}$ 上 $r$-neighbour bootstrap percolation 的临界概率 $p_\eta(K_q^{\square d},2)$ 的精确渐近式，并证明了超立方体 $[2]^d$ 上一般 $r$ 的临界概率满足 $p_c([2]^d,r)=\exp(-\Theta_r(d^{1/2^{r-1}}))$。<br/><br/>命中: threshold, bootstrap percolation<br/><br/>Wanfang Chen, Jiabao Yang]]></description>
+    </item>
+    <item>
+      <title>Exotic torsion-free hyperbolic groups from a new model of random groups II: non-sofic and non-residually finite hyperbolic groups with expanding Cayley graphs, property (T), property (FA) and Menger curve boundaries</title>
+      <link>https://arxiv.org/abs/2612.27504</link>
+      <guid isPermaLink="false">arxiv:2612.27504</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[在随机群的 labeled configuration model 中给出 link 分布的谱条件与 turn 条件，证明随机群以压倒性概率具有 property (T) 与 property (FA)，从而构造出非 sofic、非 residually finite 的 torsion-free hyperbolic 群，其 Cayley graph 具有一致 spectral gap、Menger curve boundary，且特征 $p$ 群代数非 directly finite。<br/><br/>命中: Cayley graph<br/><br/>Winston Lee, Alexei Miasnikov]]></description>
+    </item>
     <item>
       <title>Counterexamples to Thomassen's conjecture on Hamiltonian edge deletion and contraction</title>
       <link>https://arxiv.org/abs/2612.25268</link>
@@ -1231,181 +1406,6 @@
       <guid isPermaLink="false">arxiv:2612.07207</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[该论文证明了每个顶点数至多 $2k-2$ 的 2-连通 $k$-正则图都包含经过任意两条指定独立边的 Hamiltonian cycle，且该界对偶数 $k$ 是紧的。<br/><br/>命中: Hamiltonian cycle<br/><br/>Xia Lia, Weihua Yang]]></description>
-    </item>
-    <item>
-      <title>Every $K_{t+1}$-minor-free graph is $200t$-colourable</title>
-      <link>https://arxiv.org/abs/2612.07294</link>
-      <guid isPermaLink="false">arxiv:2612.07294</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明每个不含 $K_{t+1}$ minor 的图是 $200t$-可着色的且 $219t$-可选的，从而给出 Linear Hadwiger Conjecture 和 Linear List Hadwiger Theorem 中绝对常数的显式小界。<br/><br/>命中: @Luke Postle<br/><br/>Luke Postle, David R. Wood]]></description>
-    </item>
-    <item>
-      <title>Large seven-connected graphs with no $K_7$ minor are two-apex</title>
-      <link>https://arxiv.org/abs/2612.07532</link>
-      <guid isPermaLink="false">arxiv:2612.07532</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[证明了存在绝对常数 $N_7$，使得每个顶点数至少为 $N_7$ 且不含 $K_7$ minor 的七连通图在删除至多两个顶点后变为平面图，并给出了边数上界、度-7 顶点聚集性以及六色性等推论，且所有结果在 Lean 4 中形式化。<br/><br/>命中: threshold, treewidth<br/><br/>Cavit Erginsoy]]></description>
-    </item>
-    <item>
-      <title>Sparse arc-disjoint spanning strong subdigraphs in dense digraphs</title>
-      <link>https://arxiv.org/abs/2612.07611</link>
-      <guid isPermaLink="false">arxiv:2612.07611</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了足够大的 $k$-arc-strong tournament 包含 $k$ 个两两 arc-disjoint 的 spanning strong subdigraph，并在稠密有向图中构造了每个子图边数至多 $n+8k+2\ell-10$ 的稀疏版本。<br/><br/>命中: Hamiltonian cycle, oriented graph, oriented<br/><br/>Jia Zhou, Jørgen Bang-Jensen, Yunshu Gao]]></description>
-    </item>
-    <item>
-      <title>The lower envelope of the graph Grothendieck constant</title>
-      <link>https://arxiv.org/abs/2612.07715</link>
-      <guid isPermaLink="false">arxiv:2612.07715</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文确定了当补图的 Lovász 数趋于无穷时图 Grothendieck 常数的渐近下确界，证明其等于经典实 Grothendieck 常数，从而回答了 Alon、Makarychev、Makarychev 和 Naor 提出的问题。<br/><br/>命中: chromatic number<br/><br/>Jinsong Wu, Fulin Yang]]></description>
-    </item>
-    <item>
-      <title>Containers meets Park--Pham</title>
-      <link>https://arxiv.org/abs/2612.07914</link>
-      <guid isPermaLink="false">arxiv:2612.07914</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了一个参数依赖为对数级超图 container lemma，并展示了其在概率组合学中的应用，特别是改进了有界最大度图的 size Ramsey 数上界以及 $G(n,p)$ 对生成图的 universality 阈值。<br/><br/>命中: hypergraph container, Ramsey number, size Ramsey, @Marcelo Campos<br/><br/>Marcelo Campos, Xinbu Cheng]]></description>
-    </item>
-    <item>
-      <title>White's conjecture, exchange defects and sharp Gröbner bounds for matroids</title>
-      <link>https://arxiv.org/abs/2612.02473</link>
-      <guid isPermaLink="false">arxiv:2612.02473</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了White关于索引基交换的猜想对正则拟阵、分裂拟阵、所有spikes、无$P_9$或$P_9^*$ minor的二元拟阵以及秩或余秩至多5的拟阵成立，并给出了GRevLex变量序下二次生成的尖锐次数上界$\binom{d+1}{2}$。<br/><br/>命中: threshold<br/><br/>Eren Ercan]]></description>
-    </item>
-    <item>
-      <title>Wilf's Conjecture Revisited: Apéry-Set Criteria and Further Sufficient Conditions</title>
-      <link>https://arxiv.org/abs/2612.02495</link>
-      <guid isPermaLink="false">arxiv:2612.02495</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文通过 Apéry 集准则给出了 Wilf 猜想的新充分条件，将已有阈值从渐近 $\frac{9}{8}\rho^4$ 改进到 $\frac{1}{2}\rho^4$。<br/><br/>命中: threshold<br/><br/>Tapas Chatterjee, Sagar Mandal, Mohan]]></description>
-    </item>
-    <item>
-      <title>Extremal cacti for the number of connected sets</title>
-      <link>https://arxiv.org/abs/2612.02504</link>
-      <guid isPermaLink="false">arxiv:2612.02504</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文解决了2022年提出的一个问题：在仙人掌图（cacti）类中，对于给定的顶点数 $n$ 和环数 $d&gt;1$，刻画了使连通集数量 $N(G)$ 最小和最大的图，并给出了精确的极值公式。<br/><br/>命中: extremal graph<br/><br/>Audace A. V. Dossou-Olory, Ahmed Alghafri, J. Léon Gnonlonfoun]]></description>
-    </item>
-    <item>
-      <title>Target Ramsey Numbers: Smallest Counterexamples and Two-Row Ladders</title>
-      <link>https://arxiv.org/abs/2612.02508</link>
-      <guid isPermaLink="false">arxiv:2612.02508</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文确定了目标 Ramsey 数超过普通 Ramsey 数的最小反例（bowtie 图），并证明两行 ladder $L_t$ 的目标 Ramsey 数满足 $\mathrm{TR}(L_t)=(\sqrt{10}+o(1))t$。<br/><br/>命中: Ramsey number<br/><br/>Naoki Yoshida]]></description>
-    </item>
-    <item>
-      <title>The inertia of the distance matrix of threshold graphs</title>
-      <link>https://arxiv.org/abs/2612.02794</link>
-      <guid isPermaLink="false">arxiv:2612.02794</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文证明了连通 threshold graph 的距离矩阵 $D$ 的正特征值个数介于 $\lfloor(h+\tfrac32)\theta/\pi+\tfrac12\rfloor$ 与 $h+1$ 之间（其中 $\theta=\arccos(3/4)$），并刻画了上下界取等的情形。<br/><br/>命中: threshold<br/><br/>Dionatan R. Schmidt, Fernando C. Tura]]></description>
-    </item>
-    <item>
-      <title>The Ramsey number of a hexagon with $k$ pendant edges at one vertex is $2k+5$ for even $k\ge 4$</title>
-      <link>https://arxiv.org/abs/2612.03131</link>
-      <guid isPermaLink="false">arxiv:2612.03131</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[论文证明了对于所有偶数 $k\ge 4$，$R(C_6^k)=2k+5$，从而否定了 Low 和 Kapbasov 关于 $R(C_6^k)=2k+6$ 的猜想，并完全确定了 $R(C_6^k)$ 对所有 $k\ge1$ 的值。<br/><br/>命中: Ramsey number<br/><br/>Om Shah]]></description>
-    </item>
-    <item>
-      <title>Every graph with no $K_7^-$ minor is $6$-colorable</title>
-      <link>https://arxiv.org/abs/2612.03262</link>
-      <guid isPermaLink="false">arxiv:2612.03262</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[证明了每个不含 $K_7^-$ minor 的图都是 6-可着色的，从而证实了 Norin 和 Totschnig 的猜想。<br/><br/>命中: threshold<br/><br/>Ken-ichi Kawarabayashi, Alexandre Simon]]></description>
-    </item>
-    <item>
-      <title>Sharp Threshold for Non-Monotonicity of Closed Convexity and Locally Good Non-Convex Neural Codes</title>
-      <link>https://arxiv.org/abs/2612.03391</link>
-      <guid isPermaLink="false">arxiv:2612.03391</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文在 $n=5$ 个神经元上构造了一对码字 $C_4 \subsetneq C_5'$，证明了 closed convexity 的非单调性，并给出了一个局部良好但既非 open 也非 closed convex 的神经码，从而解决了 Gambacini 等人的猜想和问题。<br/><br/>命中: threshold<br/><br/>Weida Liu]]></description>
-    </item>
-    <item>
-      <title>Hamiltonicity of generalized Pell graphs and the connectivity of four classes of partial cubes</title>
-      <link>https://arxiv.org/abs/2612.03425</link>
-      <guid isPermaLink="false">arxiv:2612.03425</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了广义 Pell 图 $\Pi_{n,k}$ 的 Hamiltonicity 当且仅当 $n\geq3$ 且阶为偶数，并通过引入 asymmetric matched sum 统一确定了四类递归图（广义 Pell 图、Munarini 图、metallic cubes、Horadam cubes）的顶点连通度和边连通度均等于最小度。<br/><br/>命中: Hamiltonicity<br/><br/>Zhaoman Huang, Yan-Ting Xie, Shou-Jun Xu]]></description>
-    </item>
-    <item>
-      <title>On the structure and size of extremal graphs with a given number of perfect matchings</title>
-      <link>https://arxiv.org/abs/2612.03436</link>
-      <guid isPermaLink="false">arxiv:2612.03436</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了 Hartke 等人关于给定完美匹配数目的极值图边数上界的猜想，并解决了 Dudek 和 Schmitt 的两个问题以及另一个关于 $m_p$ 趋于无穷的猜想。<br/><br/>命中: extremal graph<br/><br/>Fuliang Lu, Zixuan Yang]]></description>
-    </item>
-    <item>
-      <title>A four-color counterexample to Hedetniemi's conjecture for Borel graphs</title>
-      <link>https://arxiv.org/abs/2612.03444</link>
-      <guid isPermaLink="false">arxiv:2612.03444</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[构造了两个 Borel 图，其 Borel 色数分别为 $\aleph_0$ 和 $4$，但乘积的 Borel 色数为 $3$，从而给出 Hedetniemi 猜想在 Borel 图上的四色反例。<br/><br/>命中: chromatic number<br/><br/>Jialiang He]]></description>
-    </item>
-    <item>
-      <title>Exact Anti-Ramsey Numbers for \(kP_4\cup tP_2\) via Matchings</title>
-      <link>https://arxiv.org/abs/2612.03588</link>
-      <guid isPermaLink="false">arxiv:2612.03588</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了对于所有 $k,t\ge1$ 和 $n\ge4k+2t$，有 $\AR(n,kP_4\cup tP_2)=\AR(n,(2k+t)P_2)$，并给出了 $k\ge2$、$n\ge4k$ 时 $\AR(n,kP_4)$ 的精确值，从而完全确定了 $\AR(n,kP_4\cup tP_2)$。<br/><br/>命中: Ramsey number<br/><br/>Ali Ghalavand, Duo-Lei Wang]]></description>
-    </item>
-    <item>
-      <title>Critical exponent of infinite words coding $β$-integers associated with simple Parry numbers</title>
-      <link>https://arxiv.org/abs/2612.03610</link>
-      <guid isPermaLink="false">arxiv:2612.03610</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文给出了计算简单 Parry 无限词（编码 $\beta$-整数间距离）的 critical exponent 与 asymptotic critical exponent 的通用算法，并证明了每个 confluent 简单 Parry 无限词的这两个指数相等且求出了其值。<br/><br/>命中: threshold<br/><br/>Lubomíra Dvořáková, Martina Moravcová]]></description>
-    </item>
-    <item>
-      <title>Blowing up the Pósa-Seymour theorem</title>
-      <link>https://arxiv.org/abs/2612.03689</link>
-      <guid isPermaLink="false">arxiv:2612.03689</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了 Pósa-Seymour 定理的 blow-up 版本：在最小度 $\delta(G)\geq (r/(r+1)+\varepsilon)n$ 的 $n$ 顶点图中，对任意 $\ell\in[n/(c\log n),n/M]$，$G$ 包含一个顶点张成的、$r$ 次幂循环的完全 blow-up，其簇大小均在 $(1\pm\eta)n/\ell$ 内。<br/><br/>命中: Hamilton cycle<br/><br/>Zhilan Wang, Shuo Wei]]></description>
-    </item>
-    <item>
-      <title>Vanishing $\ell$-degree Turán densities: characterization and complexity</title>
-      <link>https://arxiv.org/abs/2612.03830</link>
-      <guid isPermaLink="false">arxiv:2612.03830</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文刻画了满足 $\ell$-度 Turán 密度 $\pi_\ell(F)=0$ 的 $k$-一致超图 $F$，证明它们恰好是允许 $(k-\ell)$-layered coloring 的超图，并由此推出判定 $\pi_\ell(F)=0$ 是 $\mathrm{NP}$-完全的。<br/><br/>命中: threshold<br/><br/>Hao Lin, Wenling Zhou]]></description>
-    </item>
-    <item>
-      <title>The Hitting Time Asymmetry Index of Graphs</title>
-      <link>https://arxiv.org/abs/2612.03860</link>
-      <guid isPermaLink="false">arxiv:2612.03860</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了图（特别是树）的 hitting-time asymmetry index $\mathcal{A}$，证明了其与 total transmission irregularity 的等价性，并部分验证了路径树最大化 $\mathcal{A}$ 的猜想。<br/><br/>命中: hitting time<br/><br/>Shunya Tamura, José Luis Palacios, Aleksandar Petojević]]></description>
-    </item>
-    <item>
-      <title>Hamilton Cycles on 2-Associahedra via Phase-Switching Edges</title>
-      <link>https://arxiv.org/abs/2612.03998</link>
-      <guid isPermaLink="false">arxiv:2612.03998</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了每个 2-associahedron 的 1-skeleton 是 Hamiltonian 的，并给出了构造性的无历史生成算法，用于生成相邻最大 2-bracketings 仅差一次 flip 的循环 Gray code。<br/><br/>命中: Hamilton cycle, Hamiltonicity, Hamilton path<br/><br/>Spencer Backman, Hung P. Hoang, Daria Poliakova]]></description>
-    </item>
-    <item>
-      <title>Ramsey numbers of degenerate graphs: a single-exponential bound</title>
-      <link>https://arxiv.org/abs/2612.04043</link>
-      <guid isPermaLink="false">arxiv:2612.04043</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了每个 $n$ 个顶点的 $d$-degenerate $q$-colourable 图 $H$ 满足 $r(H)\leq 2^{O(dq)}n$，从而将 Lee 关于 Burr–Erdős 猜想中常数 $c_d$ 的双指数上界改进为单指数上界 $c_d\leq 2^{O(d^2)}$。<br/><br/>命中: Ramsey number<br/><br/>Wen Chen, Qizhong Lin]]></description>
-    </item>
-    <item>
-      <title>Layered vanishing hypergraphs have zero codegree Turán density</title>
-      <link>https://arxiv.org/abs/2612.04128</link>
-      <guid isPermaLink="false">arxiv:2612.04128</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文引入 layered vanishing order 的概念，证明具有该性质的 $k$-graph $F$ 满足 codegree Turán density $\pi_{\rm co}(F)=0$，并据此刻画了 $k$-uniform tight cycle 的哪些 tight 子图具有零 codegree Turán density。<br/><br/>命中: @Hong Liu<br/><br/>Laihao Ding, Jie Han, Suyun Jiang, Ander Lamaison, Hong Liu]]></description>
-    </item>
-    <item>
-      <title>Iterated block sorting and a maximum over primes</title>
-      <link>https://arxiv.org/abs/2612.02738</link>
-      <guid isPermaLink="false">arxiv:2612.02738</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[论文研究了从正整数序列出发、按素数/非素数交替进行迭代块排序的过程，证明了 Mikhail Kurkov 关于最终位置 $b(p_{n-1}+1)$ 等于 $\max_{1\le i\le n}p_i(n+1-i)$ 的猜想（除 $n=5$ 外），并给出该序列的渐近行为。<br/><br/>命中: threshold<br/><br/>Islam Mederov]]></description>
     </item>
   </channel>
 </rss>

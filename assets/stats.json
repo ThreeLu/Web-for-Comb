@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T08:40:43+00:00",
-  "total_days": 139,
-  "total_matched": 1633,
+  "generated": "2026-12-18T08:34:34+00:00",
+  "total_days": 140,
+  "total_matched": 1659,
   "daily": [
     {
       "date": "2026-06-02",
@@ -697,20 +697,25 @@
       "date": "2026-12-17",
       "matched": 20,
       "fetched": 120
+    },
+    {
+      "date": "2026-12-18",
+      "matched": 26,
+      "fetched": 145
     }
   ],
   "keywords": [
     [
       "threshold",
-      395
+      401
     ],
     [
       "chromatic number",
-      203
+      205
     ],
     [
       "Cayley graph",
-      131
+      134
     ],
     [
       "Ramsey number",
@@ -718,42 +723,42 @@
     ],
     [
       "oriented",
-      115
+      117
     ],
     [
       "extremal graph",
-      108
+      109
     ],
     [
       "random graph",
-      101
+      103
     ],
     [
       "transversal",
-      73
+      75
     ],
     [
       "Turán number",
-      59
+      60
     ],
     [
       "Hamilton cycle",
-      54
+      56
     ],
     [
       "Latin square",
-      51
+      52
     ],
     [
       "oriented graph",
       45
     ],
     [
-      "treewidth",
-      38
+      "Hamiltonicity",
+      39
     ],
     [
-      "Hamiltonicity",
+      "treewidth",
       38
     ],
     [
@@ -762,7 +767,7 @@
     ],
     [
       "Turán problem",
-      30
+      31
     ],
     [
       "supersaturation",
@@ -801,19 +806,23 @@
       12
     ],
     [
+      "additive combinatorics",
+      10
+    ],
+    [
       "block design",
       10
     ],
     [
-      "probabilistic method",
-      9
-    ],
-    [
-      "additive combinatorics",
-      9
+      "bootstrap percolation",
+      10
     ],
     [
       "Lovász local lemma",
+      10
+    ],
+    [
+      "probabilistic method",
       9
     ],
     [
@@ -822,10 +831,6 @@
     ],
     [
       "regularity lemma",
-      8
-    ],
-    [
-      "bootstrap percolation",
       8
     ],
     [
@@ -853,11 +858,11 @@
       6
     ],
     [
-      "Ramsey multiplicity",
-      5
+      "Dirac-type",
+      6
     ],
     [
-      "Dirac-type",
+      "Ramsey multiplicity",
       5
     ],
     [
@@ -916,7 +921,7 @@
     ],
     [
       "Peter Keevash",
-      7
+      8
     ],
     [
       "Zach Hunter",
@@ -931,16 +936,16 @@
       6
     ],
     [
+      "Cosmin Pohoata",
+      6
+    ],
+    [
       "Rajko Nenadov",
       6
     ],
     [
-      "Cosmin Pohoata",
-      5
-    ],
-    [
       "Jaehoon Kim",
-      5
+      6
     ],
     [
       "Noga Alon",
@@ -979,6 +984,10 @@
       3
     ],
     [
+      "Candida Bowtell",
+      3
+    ],
+    [
       "Jacob Fox",
       3
     ],
@@ -988,10 +997,6 @@
     ],
     [
       "Alan Frieze",
-      2
-    ],
-    [
-      "Candida Bowtell",
       2
     ],
     [
