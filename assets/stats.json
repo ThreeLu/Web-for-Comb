@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T08:34:34+00:00",
-  "total_days": 140,
-  "total_matched": 1659,
+  "generated": "2026-12-21T09:18:43+00:00",
+  "total_days": 141,
+  "total_matched": 1677,
   "daily": [
     {
       "date": "2026-06-02",
@@ -702,16 +702,21 @@
       "date": "2026-12-18",
       "matched": 26,
       "fetched": 145
+    },
+    {
+      "date": "2026-12-21",
+      "matched": 18,
+      "fetched": 105
     }
   ],
   "keywords": [
     [
       "threshold",
-      401
+      404
     ],
     [
       "chromatic number",
-      205
+      209
     ],
     [
       "Cayley graph",
@@ -719,19 +724,19 @@
     ],
     [
       "Ramsey number",
-      123
+      125
     ],
     [
       "oriented",
-      117
+      121
     ],
     [
       "extremal graph",
-      109
+      110
     ],
     [
       "random graph",
-      103
+      104
     ],
     [
       "transversal",
@@ -751,15 +756,15 @@
     ],
     [
       "oriented graph",
-      45
+      47
+    ],
+    [
+      "treewidth",
+      39
     ],
     [
       "Hamiltonicity",
       39
-    ],
-    [
-      "treewidth",
-      38
     ],
     [
       "Hamiltonian cycle",
@@ -767,7 +772,7 @@
     ],
     [
       "Turán problem",
-      31
+      32
     ],
     [
       "supersaturation",
@@ -782,6 +787,10 @@
       19
     ],
     [
+      "Hamilton path",
+      14
+    ],
+    [
       "Ramsey theory",
       14
     ],
@@ -792,10 +801,6 @@
     [
       "diagonal Ramsey",
       14
-    ],
-    [
-      "Hamilton path",
-      13
     ],
     [
       "hitting time",
@@ -838,6 +843,10 @@
       8
     ],
     [
+      "Steiner triple system",
+      8
+    ],
+    [
       "tight Hamilton cycle",
       7
     ],
@@ -854,12 +863,12 @@
       6
     ],
     [
-      "Steiner triple system",
+      "Dirac-type",
       6
     ],
     [
-      "Dirac-type",
-      6
+      "graph minor",
+      5
     ],
     [
       "Ramsey multiplicity",
@@ -875,10 +884,6 @@
     ],
     [
       "semi-random",
-      4
-    ],
-    [
-      "graph minor",
       4
     ],
     [
