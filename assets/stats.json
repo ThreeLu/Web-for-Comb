@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21T09:18:43+00:00",
-  "total_days": 141,
-  "total_matched": 1677,
+  "generated": "2026-12-23T08:57:29+00:00",
+  "total_days": 142,
+  "total_matched": 1706,
   "daily": [
     {
       "date": "2026-06-02",
@@ -707,32 +707,37 @@
       "date": "2026-12-21",
       "matched": 18,
       "fetched": 105
+    },
+    {
+      "date": "2026-12-23",
+      "matched": 29,
+      "fetched": 132
     }
   ],
   "keywords": [
     [
       "threshold",
-      404
+      410
     ],
     [
       "chromatic number",
-      209
+      210
     ],
     [
       "Cayley graph",
-      134
+      136
     ],
     [
       "Ramsey number",
-      125
+      129
     ],
     [
       "oriented",
-      121
+      123
     ],
     [
       "extremal graph",
-      110
+      114
     ],
     [
       "random graph",
@@ -740,7 +745,7 @@
     ],
     [
       "transversal",
-      75
+      76
     ],
     [
       "Turán number",
@@ -748,7 +753,7 @@
     ],
     [
       "Hamilton cycle",
-      56
+      57
     ],
     [
       "Latin square",
@@ -760,7 +765,7 @@
     ],
     [
       "treewidth",
-      39
+      40
     ],
     [
       "Hamiltonicity",
@@ -768,7 +773,7 @@
     ],
     [
       "Hamiltonian cycle",
-      33
+      35
     ],
     [
       "Turán problem",
@@ -803,19 +808,23 @@
       14
     ],
     [
+      "combinatorial design",
+      13
+    ],
+    [
       "hitting time",
       13
     ],
     [
-      "combinatorial design",
-      12
+      "block design",
+      11
     ],
     [
-      "additive combinatorics",
+      "probabilistic method",
       10
     ],
     [
-      "block design",
+      "additive combinatorics",
       10
     ],
     [
@@ -827,7 +836,7 @@
       10
     ],
     [
-      "probabilistic method",
+      "Steiner triple system",
       9
     ],
     [
@@ -839,16 +848,12 @@
       8
     ],
     [
+      "tight Hamilton cycle",
+      8
+    ],
+    [
       "extremal combinatorics",
       8
-    ],
-    [
-      "Steiner triple system",
-      8
-    ],
-    [
-      "tight Hamilton cycle",
-      7
     ],
     [
       "multicolour Ramsey",
@@ -903,11 +908,11 @@
       3
     ],
     [
-      "absorption method",
+      "Existence Conjecture",
       3
     ],
     [
-      "rainbow Turán",
+      "absorption method",
       3
     ]
   ],
@@ -922,11 +927,11 @@
     ],
     [
       "Andrey Kupavskii",
-      12
+      13
     ],
     [
       "Peter Keevash",
-      8
+      9
     ],
     [
       "Zach Hunter",
@@ -997,6 +1002,10 @@
       3
     ],
     [
+      "Stefan Glock",
+      3
+    ],
+    [
       "Wojciech Samotij",
       2
     ],
@@ -1010,10 +1019,6 @@
     ],
     [
       "Oliver Riordan",
-      2
-    ],
-    [
-      "Stefan Glock",
       2
     ],
     [

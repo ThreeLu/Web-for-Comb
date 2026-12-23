@@ -5,8 +5,204 @@
     <link>https://threelu.github.io/Web-for-Comb/</link>
     <description>每日匹配的组合数学与图论 arXiv 新论文（含中文 TL;DR）。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:18:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:57:29 +0000</lastBuildDate>
     <atom:link href="https://threelu.github.io/Web-for-Comb/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Beyond Diameter 5: Regular K-Geodetic Graphs from Generalized Polygons, Partial Truncations, and Distance-Regularity</title>
+      <link>https://arxiv.org/abs/2612.35535</link>
+      <guid isPermaLink="false">arxiv:2612.35535</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究广义多边形关联图的全截断与部分截断（flag graph）构造，得到直径 6、8、12 的无穷族 bigeodetic 图以及直径 6、9 的严格 trigeodetic 图，并证明任何最小度至少为 3 的二分图都不可能是 bigeodetic 的。<br/><br/>命中: combinatorial design<br/><br/>Carlos E. Frasser]]></description>
+    </item>
+    <item>
+      <title>Linear-size coordinate subtensors for slice rank and partition rank</title>
+      <link>https://arxiv.org/abs/2612.35562</link>
+      <guid isPermaLink="false">arxiv:2612.35562</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文证明：任意 slice rank 至少为 $\ell$ 的张量都存在一个每条轴至多 $\ell$ 个原始坐标的 subtensor，其 slice rank 大于 $2\ell/(ed(\log d+3))$（三轴情形改进为 $\ell/11$），并对 full partition rank 给出线性边长且按比例保留的结果。<br/><br/>命中: threshold<br/><br/>Pakin Methawisal]]></description>
+    </item>
+    <item>
+      <title>Unicyclic graphs with given diameter and the maximum number of connected sets</title>
+      <link>https://arxiv.org/abs/2612.35778</link>
+      <guid isPermaLink="false">arxiv:2612.35778</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文刻画了在给定直径 $d$ 和阶数 $n$ 下，使连通集（connected sets）数量最大的单圈图（unicyclic graphs）的结构，并证明当 $n$ 充分大时唯一极值图在 $d\le 12$ 时为含 $4$-cycle 的图、在 $d\ge 13$ 时为含 $6$-cycle 的图。<br/><br/>命中: extremal graph<br/><br/>Audace A. V. Dossou-Olory, Ahmed Alghafri, A. Ganiou D. Atindehou]]></description>
+    </item>
+    <item>
+      <title>List-color function thresholds for $K_{2,t}$ and general graphs</title>
+      <link>https://arxiv.org/abs/2612.35800</link>
+      <guid isPermaLink="false">arxiv:2612.35800</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究 list-color function threshold $\tau(G)$，确定了 $K_{2,t}$ 的精确阈值（几乎对所有 $t$），证明 $\tau(K_{h,t})=\Theta(t/\log t)$，并给出一般图 $\tau_{\max}(m)=\Theta(m/\log m)$ 的界。<br/><br/>命中: threshold<br/><br/>Xiamiao Zhao, Xuyang Yan, Mei Lu]]></description>
+    </item>
+    <item>
+      <title>Twin compression for metric and upper dimension of graphs</title>
+      <link>https://arxiv.org/abs/2612.35801</link>
+      <guid isPermaLink="false">arxiv:2612.35801</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文提出 twin-compression 方法，将图的 metric dimension $\dim(G)$ 与 upper dimension $\dim^{+}(G)$ 分解为强制贡献 $b(G)=|V(G)|-q$ 与 twin activation clutter $\mathcal K(G)$ 的 transversal 数，并给出多种精确结果与界。<br/><br/>命中: transversal<br/><br/>M. Aijaz, S. Pirzada, Shahnawaz A. Rather]]></description>
+    </item>
+    <item>
+      <title>Anti-Ramsey Numbers of Linear Forests with Even-Order Paths</title>
+      <link>https://arxiv.org/abs/2612.35802</link>
+      <guid isPermaLink="false">arxiv:2612.35802</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文完全确定了由至少两条偶数阶路径的不交并 $H$ 构成的 anti-Ramsey 数 $\operatorname{AR}(n,H)$，对所有 $n\ge |V(H)|$ 给出精确值。<br/><br/>命中: Ramsey number<br/><br/>Duo-Lei Wang]]></description>
+    </item>
+    <item>
+      <title>A shortest-path criterion for isomorphic resonance graphs</title>
+      <link>https://arxiv.org/abs/2612.35803</link>
+      <guid isPermaLink="false">arxiv:2612.35803</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文通过一个由单个完美匹配和有向最短路构造的不变量，刻画了两个连通平面二部图的 resonance graph 何时同构。<br/><br/>命中: threshold<br/><br/>Guangfu Wang, Saihua Liu]]></description>
+    </item>
+    <item>
+      <title>Symmetric spectral extremal graphs for families whose decomposition family contains a linear forest</title>
+      <link>https://arxiv.org/abs/2612.35914</link>
+      <guid isPermaLink="false">arxiv:2612.35914</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文证明了当有限图族 $\mathcal{F}$ 的最小色数为 $p+1\ge3$ 且其分解族包含线性森林时，充分大的 $n$ 阶 $\mathcal{F}$-free 图中最大邻接谱半径图具有对称结构：删去有界个顶点后为 $p$ 个 $n/p+O(1)$ 阶部分的完全 join，每部分由某个有界连通图的拷贝组成。<br/><br/>命中: extremal graph, chromatic number<br/><br/>Amir Hossein Nokhodkar]]></description>
+    </item>
+    <item>
+      <title>A unified complete $t$-intersection theorem for multiply intersecting families</title>
+      <link>https://arxiv.org/abs/2612.36093</link>
+      <guid isPermaLink="false">arxiv:2612.36093</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文给出了一个统一而简短的证明，确认 Frankl families 是 $r$-wise $t$-intersecting 族在 uniform measure（$n&gt;2k-t$）和 $p$-biased measure（$p\le 1/2$）下的极值例子，覆盖所有 $r\ge 2$ 与 $t$。<br/><br/>命中: @Andrey Kupavskii<br/><br/>Andrey Kupavskii, Yakov Shubin]]></description>
+    </item>
+    <item>
+      <title>Exact minimum codegree thresholds for Steiner triple systems in 3-uniform hypergraphs</title>
+      <link>https://arxiv.org/abs/2612.36405</link>
+      <guid isPermaLink="false">arxiv:2612.36405</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了对于充分大的 $n\equiv1,3\pmod6$，任意 $n$ 个顶点且最小 codegree $\delta_2(H)\geq \frac{3n}{4}-2$ 的 $3$-uniform hypergraph $H$ 都包含一个 Steiner triple system STS($n$)，并证明该界是紧的。<br/><br/>命中: threshold, Steiner triple system<br/><br/>Menglong Zhang, Gennian Ge]]></description>
+    </item>
+    <item>
+      <title>Tight Bounds and Extremal Structures for the Maximum Linear Arrangement of Unicyclic Graphs</title>
+      <link>https://arxiv.org/abs/2612.36537</link>
+      <guid isPermaLink="false">arxiv:2612.36537</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文确定了 $n$ 个顶点的单圈图的最大线性排列（MaxLA）不变量 $S(U)$ 的紧上界与紧下界，并刻画了达到这些界的极值图结构。<br/><br/>命中: extremal graph<br/><br/>Meiping Xu]]></description>
+    </item>
+    <item>
+      <title>Asphericity and discrete asphericity of real hyperplane arrangements</title>
+      <link>https://arxiv.org/abs/2612.36548</link>
+      <guid isPermaLink="false">arxiv:2612.36548</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[证明了有限中心实超平面排列的复化补空间若为 aspherical，则其 tope graph 是 discretely aspherical，并给出基于非正曲率的图离散 asphericity 判据。<br/><br/>命中: oriented<br/><br/>Ye Liu, So Yamagata]]></description>
+    </item>
+    <item>
+      <title>A disconnected flip graph for $31$ points in $\mathbb R^4$ via toric fivefolds</title>
+      <link>https://arxiv.org/abs/2612.36749</link>
+      <guid isPermaLink="false">arxiv:2612.36749</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[作者通过构造一个光滑完备但非射影的 toric 五维簇，得到 $\mathbb R^4$ 中 $31$ 个格点构成的 flip graph 不连通，从而回答了 Santos 问题的四维情形并否定了 Fujino--Sato 猜想在五维的情形。<br/><br/>命中: oriented<br/><br/>Osamu Fujino, Hiroshi Sato]]></description>
+    </item>
+    <item>
+      <title>Legitimate six-colorings of large projective planes and the Alon-Füredi conjecture</title>
+      <link>https://arxiv.org/abs/2612.36785</link>
+      <guid isPermaLink="false">arxiv:2612.36785</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[证明了阶数 $q\ge10^{50}$ 的任意射影平面都存在合法的六染色，每条线上每种颜色至少含 $q/100$ 个点，从而证明 Alon-Füredi 猜想的上界部分。<br/><br/>命中: probabilistic method<br/><br/>Peter Sziklai]]></description>
+    </item>
+    <item>
+      <title>Induced minors, tree-independence number, and even-hole-free layered wheels</title>
+      <link>https://arxiv.org/abs/2612.36828</link>
+      <guid isPermaLink="false">arxiv:2612.36828</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[该论文构造了无三角形且不含 $K_{t,t}$ 与 $W_{t\times t}$ 作为 induced minor 的遗传类，其 tree-independence number 超多对数，并构造了 even-hole-free 的 layered wheels 变体，从而否定了若干关于 tree-independence number、$(\tw,\omega)$-有界性与 even-hole-free 图的猜想。<br/><br/>命中: treewidth<br/><br/>Amir Nikabadi, Paweł Rzążewski]]></description>
+    </item>
+    <item>
+      <title>The hypergraph Oberwolfach problem and the wreath conjecture</title>
+      <link>https://arxiv.org/abs/2612.36882</link>
+      <guid isPermaLink="false">arxiv:2612.36882</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了超图 Oberwolfach 问题在 $k\ge3$ 时的渐近解：$K_n^{(k)}$ 可分解为任意给定的 $\binom nk/n$ 个 tight cycle factor 列表（圈长至少 $k+2$），并由此解决 Ehard--Joos 猜想、Bailey--Stevens 猜想以及 Baranyai--Katona 的 wreath 猜想。<br/><br/>命中: Hamilton cycle, tight Hamilton cycle<br/><br/>Liangdong Fan, Yongchun Lu]]></description>
+    </item>
+    <item>
+      <title>Ramsey numbers for color-avoiding monotone paths</title>
+      <link>https://arxiv.org/abs/2612.37026</link>
+      <guid isPermaLink="false">arxiv:2612.37026</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文研究了有序超图中避免使用过多颜色的单调紧路径的 Ramsey 数 $N_k(n;q,p)$，确定了其塔高的精确值，并在广泛参数范围内给出了增长阶的上下界。<br/><br/>命中: Ramsey number<br/><br/>Qizhong Lin, Lin Niu]]></description>
+    </item>
+    <item>
+      <title>Existence of incomplete block designs</title>
+      <link>https://arxiv.org/abs/2612.37192</link>
+      <guid isPermaLink="false">arxiv:2612.37192</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文解决了任意 index 且仅有一个 block size 的 incomplete pairwise balanced design 的渐近存在性问题，并由此证明了 Dukes、Lamken 和 Ling 于 2016 年提出的猜想。<br/><br/>命中: block design, @Stefan Glock<br/><br/>Jack Allsop, Stefan Glock]]></description>
+    </item>
+    <item>
+      <title>Crystallizations Through the Lens of Involutions</title>
+      <link>https://arxiv.org/abs/2612.37195</link>
+      <guid isPermaLink="false">arxiv:2612.37195</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[论文引入 Cayley gem 与 Cayley crystallization 的概念，利用 color group 的 involution 结构与有限 Coxeter 系统，分类了所有允许 Cayley crystallization 的连通闭 PL $n$-流形（$n\geq 2$）。<br/><br/>命中: Cayley graph<br/><br/>Anshu Agarwal, Nafaa Chbili, Raju Kumar Gupta]]></description>
+    </item>
+    <item>
+      <title>Ore-type conditions for rainbow paths in graph collections</title>
+      <link>https://arxiv.org/abs/2612.37283</link>
+      <guid isPermaLink="false">arxiv:2612.37283</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文刻画了满足 Ore 型条件 $\sigma_2(G_i)\ge n-2$ 却无 rainbow Hamiltonian path 的图族 $\mathcal{G}$，并在更强条件下给出 rainbow panconnected 的完整刻画。<br/><br/>命中: Hamiltonian cycle<br/><br/>Xiaoxue Zhang, Lihua You]]></description>
+    </item>
+    <item>
+      <title>Graphs with Total $k$-Clique Isolation Number Equal to $2n/(k+2)$</title>
+      <link>https://arxiv.org/abs/2612.37290</link>
+      <guid isPermaLink="false">arxiv:2612.37290</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文刻画了所有满足总 $k$-团隔离数 $\iota_t(G,k)=2n/(k+2)$ 的连通图，即 Cao、An 与 Wu 所证上界的极值图。<br/><br/>命中: extremal graph<br/><br/>Ning Zhang, Meiqin Wang, Min Xu]]></description>
+    </item>
+    <item>
+      <title>Anti-Ramsey number for independent cliques</title>
+      <link>https://arxiv.org/abs/2612.37521</link>
+      <guid isPermaLink="false">arxiv:2612.37521</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文确定了当 $n\geq 2k^6+2k^3(t-2)^2+2(t-2)^2$、$k\geq 4$、$t\geq 2$ 时，独立团 $tK_k$ 的 anti-Ramsey 数 $ar(n,tK_k)$。<br/><br/>命中: Ramsey number<br/><br/>Hongliang Lu, Xinyue Luo, Xinxin Ma]]></description>
+    </item>
+    <item>
+      <title>Lubell Bounds and the Poset Ramsey Number of $(A\subsetneq B)\parallel C$</title>
+      <link>https://arxiv.org/abs/2612.37543</link>
+      <guid isPermaLink="false">arxiv:2612.37543</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了不含 $(A\subsetneq B)\parallel C$ 的合法族 $\mathcal{F}\subsetneq 2^{[n]}$ 的 Lubell 函数满足 $\lambda_n(\mathcal{F})\le 1+\frac{1}{n+2}$，并由此得到该禁形的 $k$-color induced poset Ramsey number 为 $k+2$。<br/><br/>命中: Ramsey number<br/><br/>Yuan Si]]></description>
+    </item>
+    <item>
+      <title>Independent sets in hypergraphs with forbidden intersections and degree bounds</title>
+      <link>https://arxiv.org/abs/2612.37665</link>
+      <guid isPermaLink="false">arxiv:2612.37665</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文确定了在禁止边交大小恰好为 $\ell$ 的 $k$-一致超图中独立集大小的 $n$ 的指数，并给出带度约束、列表及禁止 sunflower kernel 情形下的熵公式与精确阶。<br/><br/>命中: threshold<br/><br/>Nikita Lebedev]]></description>
+    </item>
+    <item>
+      <title>A proof of the Hakimi-Schmeichel-Thomassen Conjecture on Hamiltonian cycles</title>
+      <link>https://arxiv.org/abs/2612.37713</link>
+      <guid isPermaLink="false">arxiv:2612.37713</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明了每个 $n$ 个顶点的 4-连通平面三角剖分至少有 $2(n-2)(n-4)$ 个 Hamiltonian cycles，且等号成立当且仅当该图是 double wheel，从而解决了 Hakimi-Schmeichel-Thomassen 猜想。<br/><br/>命中: Hamiltonian cycle<br/><br/>Xiaonan Liu, Zhiyu Wang, Xingxing Yu]]></description>
+    </item>
+    <item>
+      <title>Improvement of the Asymptotic Formula in Waring's Problem with Almost Proportional Summands</title>
+      <link>https://arxiv.org/abs/2612.36618</link>
+      <guid isPermaLink="false">arxiv:2612.36618</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文对 Waring 问题中“几乎成比例”的 $n$ 次幂和表示数建立了改进的渐近公式，给出了奇异积分展开中 $H^2/N^2$ 阶的正修正项，并在更小的加数个数 $r$ 与更宽的 $H$ 范围内得到主项与余项估计。<br/><br/>命中: threshold<br/><br/>Z. Kh. Rakhmonov, F. Z. Rakhmonov]]></description>
+    </item>
+    <item>
+      <title>The amalgam conjectures for one-relator groups</title>
+      <link>https://arxiv.org/abs/2612.35539</link>
+      <guid isPermaLink="false">arxiv:2612.35539</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文证明每个至少含三个生成元的一元关系群（one-relator group）都存在边群为自由群的 Baumslag-Shalen 分解，并构造反例否定 Fine 与 Peluso 的两个普遍猜想。<br/><br/>命中: Existence Conjecture<br/><br/>Jinhyuk Son]]></description>
+    </item>
+    <item>
+      <title>Thompson's group $F$ is not automatic</title>
+      <link>https://arxiv.org/abs/2612.37669</link>
+      <guid isPermaLink="false">arxiv:2612.37669</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[本文给出一个 AI 辅助的证明，表明 Thompson 群 $F$ 不是 asynchronously automatic，从而也不是 automatic，且所有结果均已在 Lean 中形式化验证。<br/><br/>命中: Cayley graph<br/><br/>James Belk, Collin Bleak, MJ Johnson, Francesco Matucci]]></description>
+    </item>
     <item>
       <title>Trinajstić indices of trees: counterexamples to Wang et al.'s theorem, a new proof of Furtula's conjecture, and critical exponents</title>
       <link>https://arxiv.org/abs/2612.29822</link>
@@ -1210,202 +1406,6 @@
       <guid isPermaLink="false">arxiv:2612.13569</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[该论文确定了球体视图障碍问题中 $n=8$ 到 $16$ 维的精确值 $\Delta_n$，并证明了达到该值的本原方向在坐标置换下唯一。<br/><br/>命中: threshold<br/><br/>Vineet Kahlon]]></description>
-    </item>
-    <item>
-      <title>On geomorphisms with a fixed target and Hopf problems</title>
-      <link>https://arxiv.org/abs/2612.12762</link>
-      <guid isPermaLink="false">arxiv:2612.12762</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文给出了从有限表示群 $\Gamma$ 到 $G$ 的同态 $\varphi$ 成为指向闭定向流形 $M$（$\pi_1(M)\cong G$）的 geomorphism 的充要条件，并证明历史上的非 Hopf 满同态都是 geomorphism。<br/><br/>命中: oriented<br/><br/>Jean-Claude Hausmann]]></description>
-    </item>
-    <item>
-      <title>Erdős Matching Theorem for vector spaces</title>
-      <link>https://arxiv.org/abs/2612.08385</link>
-      <guid isPermaLink="false">arxiv:2612.08385</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了向量空间上的 Erdős Matching Conjecture 的类比：对于 $\mathbb{F}_q^n$ 中不含 $s+1$ 个和为直和的 $k$ 维子空间的族 $\mathcal{F}$，其最大规模由两类构造给出，从而证实了 Feng、Shangguan、Yang 和 Zhang 最近提出的猜想。<br/><br/>命中: @Andrey Kupavskii<br/><br/>Elizaveta Iarovikova, Andrey Kupavskii]]></description>
-    </item>
-    <item>
-      <title>Proof of the MMS conjecture</title>
-      <link>https://arxiv.org/abs/2612.08455</link>
-      <guid isPermaLink="false">arxiv:2612.08455</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了 Manickam–Miklós–Singhi (MMS) 猜想：对任意 $n\ge 4k$ 个和为非负的实数，至少有 $\binom{n-1}{k-1}$ 个 $k$-子集和为非负。<br/><br/>命中: @Andrey Kupavskii<br/><br/>Elizaveta Iarovikova, Andrey Kupavskii, Anyuan Tian]]></description>
-    </item>
-    <item>
-      <title>A sharp curvature threshold for degree bounds in graphs of bounded Euler genus</title>
-      <link>https://arxiv.org/abs/2612.08459</link>
-      <guid isPermaLink="false">arxiv:2612.08459</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了在 Euler 亏格至多 $\gamma$ 且最小度至少为 3 的图中，Lin-Lu-Yau 曲率下界 $-1/3$ 是保证最大度有界的尖锐阈值，并给出了最大度的最优阶估计。<br/><br/>命中: threshold<br/><br/>Shuliang Bai, Shiping Liu, Xing Peng]]></description>
-    </item>
-    <item>
-      <title>Maximum signless Laplacian spectral radius of bowtie-free graphs and characterization of extremals</title>
-      <link>https://arxiv.org/abs/2612.08666</link>
-      <guid isPermaLink="false">arxiv:2612.08666</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文确定了给定边数 $m$ 且最小度至少为 2 的连通无 bowtie 图中无符号 Laplacian 谱半径的最大值，并刻画了唯一的极图，发现极图结构依赖于 $m$ 的奇偶性。<br/><br/>命中: extremal graph<br/><br/>Mainak Basunia, Pratima Panigrahi]]></description>
-    </item>
-    <item>
-      <title>Palette sizes and color multiplicities in set colorings of uniform hypergraphs</title>
-      <link>https://arxiv.org/abs/2612.08712</link>
-      <guid isPermaLink="false">arxiv:2612.08712</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文确定了完全 $k$-一致超图 $K_n^{(k)}$ 的集合染色中，在每边染 $s$ 色且每个 $p$-集至少张成 $q$ 色的约束下，最小调色板大小 $f_s^{(k)}(n,p,q)$ 的渐近行为、精确值及颜色重数分布。<br/><br/>命中: threshold<br/><br/>Guantao Chen, Qiong Fan, Chunxiang Wang]]></description>
-    </item>
-    <item>
-      <title>A Brualdi-Hoffman-Turán problem for cycles under chromatic constraints</title>
-      <link>https://arxiv.org/abs/2612.08777</link>
-      <guid isPermaLink="false">arxiv:2612.08777</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了在色数约束下，不含 $C_\ell$ 的 $m$ 边图的 Brualdi-Hoffman-Turán 问题，确定了最大邻接谱半径及其极图。<br/><br/>命中: extremal graph, Turán problem, chromatic number<br/><br/>Benju Wang, Jinlong Shu]]></description>
-    </item>
-    <item>
-      <title>Extremal problems for feasible and weakly feasible parameters in graphs of large minimum degree</title>
-      <link>https://arxiv.org/abs/2612.08851</link>
-      <guid isPermaLink="false">arxiv:2612.08851</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了最小度较大的图中可行参数与弱可行参数的极值问题，确定了在围长、最长路径阶数和匹配数有界条件下的最大值及极值图，并应用于 Hamilton 圈、迹、$P_k$-free 图的度幂和与谱半径等问题。<br/><br/>命中: Hamiltonicity, extremal graph, threshold<br/><br/>Changlong Shen, Leilei Zhang]]></description>
-    </item>
-    <item>
-      <title>Minimal Cayley graphs with vanishing independence ratio and large girth</title>
-      <link>https://arxiv.org/abs/2612.08869</link>
-      <guid isPermaLink="false">arxiv:2612.08869</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文构造了具有大围长且独立比趋于零的极小 Cayley 图，解决了 Babai 在 1990 年代提出的猜想。<br/><br/>命中: Cayley graph<br/><br/>Igor Balla, Jędrzej Hodor, Bartłomiej Kielak, Krzysztof Kosiorowski, Daniel Král']]></description>
-    </item>
-    <item>
-      <title>Maximum diversity of intersecting families</title>
-      <link>https://arxiv.org/abs/2612.08871</link>
-      <guid isPermaLink="false">arxiv:2612.08871</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了对于 $n\ge 6000$ 且 $n&gt;4k$ 的 intersecting $k$-uniform family $F$，其 diversity 满足 $\gamma(F)\le\binom{n-3}{k-2}$，并证明在 $n=4k$ 时该界仍成立，同时刻画了所有取等号的极值族。<br/><br/>命中: threshold<br/><br/>Leilei Zhang]]></description>
-    </item>
-    <item>
-      <title>The maximum degree of H-free process</title>
-      <link>https://arxiv.org/abs/2612.09053</link>
-      <guid isPermaLink="false">arxiv:2612.09053</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文验证了关于 $H$-free process 最终图的最大度上界猜想，证明当 $H$ 严格 $2$-balanced 时，$\Delta(G)\leq c_H n^{1-\frac{v_H-2}{e_H-1}}(\log n)^{\frac{1}{e_H-1}}$ 以高概率成立。<br/><br/>命中: random graph<br/><br/>Changxiang He]]></description>
-    </item>
-    <item>
-      <title>Nonintegral critical exponents of graphs: five vertices, theta graphs, and triangle-free counterexamples</title>
-      <link>https://arxiv.org/abs/2612.09089</link>
-      <guid isPermaLink="false">arxiv:2612.09089</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了 house graph 的 critical exponent 为 $3/2$，从而给出非整数 critical exponent 的首个例子，并确定了 theta graphs $\Theta(1,2,m)$ 的 admissible powers、wheel 与 planar graph 的临界指数上界，以及无三角形图的临界指数可任意接近 $2$。<br/><br/>命中: threshold<br/><br/>Ludovick Bouthat, Dominique Guillot]]></description>
-    </item>
-    <item>
-      <title>Subpolynomial Coloring of Rectangle Delaunay Graphs</title>
-      <link>https://arxiv.org/abs/2612.09149</link>
-      <guid isPermaLink="false">arxiv:2612.09149</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了任意 $n$ 个点的 rectangle Delaunay graph 的色数至多为 $\exp(O(\log n/\log\log n))$，从而改进了 Chan (2012) 的 $O(n^{0.368})$ 上界，并证明了 Chen-Pach-Szegedy-Tardos (2009) 关于独立数的猜想。<br/><br/>命中: chromatic number<br/><br/>Chaya Keller]]></description>
-    </item>
-    <item>
-      <title>An elementary proof of Thomassé's directed path conjecture</title>
-      <link>https://arxiv.org/abs/2612.09406</link>
-      <guid isPermaLink="false">arxiv:2612.09406</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文给出了 Thomassé 2005 年有向路径猜想的一个自包含的初等组合证明：每个最小出度 $d\ge 1$ 的有限 oriented graph 都包含长度为 $2d$ 的有向路径。<br/><br/>命中: oriented graph, oriented<br/><br/>Jake Brukhman]]></description>
-    </item>
-    <item>
-      <title>Disjoint cycles of different lengths in 3-diregular digraphs with only Hamiltonian cycle factors</title>
-      <link>https://arxiv.org/abs/2612.09585</link>
-      <guid isPermaLink="false">arxiv:2612.09585</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[论文证明了在仅有 Hamiltonian cycle factors 的有限简单 3-diregular digraph 中，Paley tournament on seven vertices 是唯一使得任意两个顶点不交的有向圈长度相等的图，并由此推出 directed girth 至少为 5 时必存在两个长度不同的顶点不交有向圈。<br/><br/>命中: Hamiltonian cycle<br/><br/>Duy Hieu Do]]></description>
-    </item>
-    <item>
-      <title>Solution of the Erdos-Kleitman problem for large matchings</title>
-      <link>https://arxiv.org/abs/2612.09792</link>
-      <guid isPermaLink="false">arxiv:2612.09792</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文解决了 Erdős-Kleitman matching problem 在 $s$ 相对于 $n/s$ 足够大时的情形，确定了最大无 $s$ 个两两不交成员集合族的大小 $e(n,s)$，并刻画了极值族。<br/><br/>命中: @Andrey Kupavskii<br/><br/>Cheng Chi, Andrey Kupavskii, Georgy Sokolov, Yan Wang]]></description>
-    </item>
-    <item>
-      <title>Extremal $σ$-irregularity under cyclomatic constraints: threshold structure of the extremal graphs</title>
-      <link>https://arxiv.org/abs/2612.09846</link>
-      <guid isPermaLink="false">arxiv:2612.09846</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文确定了所有具有 $n$ 个顶点和圈数 $c$ 的连通图中最大化 $\sigma$-irregularity $\sigma(G)=\sum_{uv\in E}(d(u)-d(v))^2$ 的图，并刻画了极值图的阈值结构。<br/><br/>命中: extremal graph, threshold<br/><br/>Darko Dimitrov, Shaohui Wang, Akbar Ali, Riste Škrekovski]]></description>
-    </item>
-    <item>
-      <title>Pancyclicity of graphs containing a triangle under the Chvátal-Erdős condition</title>
-      <link>https://arxiv.org/abs/2612.09849</link>
-      <guid isPermaLink="false">arxiv:2612.09849</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[证明了在 Chvátal-Erdős 条件 $\kappa(G) \ge \alpha(G)$ 下，充分大且包含三角形的图是 pancyclic 的，从而对充分大的图解决了 Jackson-Ordaz 猜想的一个加强版本以及 Amar-Fournier-Germa 猜想。<br/><br/>命中: pancyclic<br/><br/>Zhen Liu, Caihong Yang, Qinghou Zeng]]></description>
-    </item>
-    <item>
-      <title>On a problem of Erdős and Tuza concerning hypergraph transversals</title>
-      <link>https://arxiv.org/abs/2612.09852</link>
-      <guid isPermaLink="false">arxiv:2612.09852</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了 Erdős 和 Tuza 提出的关于连通 4-一致超图横截数上界的猜想，即 $q(4) = \frac{3}{14}$，并给出了精确的不等式 $14\tau(H) \leq 3(n(H)+m(H))+1$。<br/><br/>命中: transversal<br/><br/>John M. Campbell]]></description>
-    </item>
-    <item>
-      <title>Secant spreads and transversal closures: point--line operators beyond the plane</title>
-      <link>https://arxiv.org/abs/2612.09891</link>
-      <guid isPermaLink="false">arxiv:2612.09891</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[该论文将 Roulleau 的点-线算子推广到高维射影空间，引入 secant spread、transversal closure 等操作，并通过对称 geproci 配置的实例展示了这些操作如何生成或重构经典配置。<br/><br/>命中: transversal<br/><br/>Justyna Szpond]]></description>
-    </item>
-    <item>
-      <title>A lower bound for the Turán number of $K_{3,5}$</title>
-      <link>https://arxiv.org/abs/2612.09946</link>
-      <guid isPermaLink="false">arxiv:2612.09946</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文证明了 $K_{3,5}$ 的 Turán 数下界 $\operatorname{ex}(n,K_{3,5})\ge \frac35(\frac45)^{2/3}n^{5/3}(1+o(1))$。<br/><br/>命中: Turán number<br/><br/>Ivan Livinsky]]></description>
-    </item>
-    <item>
-      <title>Fair splitting of necklaces with valued beads</title>
-      <link>https://arxiv.org/abs/2612.09956</link>
-      <guid isPermaLink="false">arxiv:2612.09956</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究带值珠子的开项链公平分割问题，要求每位窃贼获得每种颜色相同数量的珠子且满足 EF1（至多差一颗珠子无嫉妒），证明了 $(t-1)(k+1)$ 个切点的紧界，并对 $t=2$ 和单色情形给出了更优的切点数。<br/><br/>命中: @Noga Alon<br/><br/>Noga Alon, Zuzanna Grabarz, Jarosław Grytczuk, Marta Więcławska]]></description>
-    </item>
-    <item>
-      <title>Small Four-Chromatic Unit Distance Graphs of Girth Five and Six</title>
-      <link>https://arxiv.org/abs/2612.10125</link>
-      <guid isPermaLink="false">arxiv:2612.10125</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文构造了围长（girth）为五和六、色数为四的忠实单位距离图（faithful unit distance graph），其中围长五的最小例子有 27 个顶点，围长六的例子有 672 个顶点。<br/><br/>命中: chromatic number<br/><br/>Jay Yoonjae Cho, Dan Ismailescu, Amelia Yeonwoo Tae]]></description>
-    </item>
-    <item>
-      <title>Bounds and extremal structure of codes with consecutive even distances in Hamming spaces</title>
-      <link>https://arxiv.org/abs/2612.10234</link>
-      <guid isPermaLink="false">arxiv:2612.10234</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了 $q$-ary Hamming 空间中距离属于连续偶数集合 $D_{s,t}=\{2s,2s+2,\ldots,2t\}$ 的码的最大尺寸 $A_q(n,D_{s,t})$，确定了其渐近值并刻画了极值码的结构。<br/><br/>命中: combinatorial design<br/><br/>Yan Zhu, Wenguo Tian]]></description>
-    </item>
-    <item>
-      <title>Graphical Descent--Maj--Inv Distributions: Classification and q-Hit Polynomials</title>
-      <link>https://arxiv.org/abs/2612.10295</link>
-      <guid isPermaLink="false">arxiv:2612.10295</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文对 Kasraoui 的 Mahonian 统计量 $\stat_U=\maj_U+\inv_{\overline U}$ 与 graphical descent number $\des_U$ 的联合分布进行分类，证明等价类由规范关系 $V_{n,S}$ 唯一刻画，共 $2^{n-1}$ 类，并通过 rook equivalence 与 Garsia--Remmel $q$-hit polynomial 给出完整不变量。<br/><br/>命中: threshold<br/><br/>Teresa Xueshan Li, Yong Zheng]]></description>
-    </item>
-    <item>
-      <title>Stability and exact bounds in sum-intersection Erdős--Ko--Rado problems</title>
-      <link>https://arxiv.org/abs/2612.10302</link>
-      <guid isPermaLink="false">arxiv:2612.10302</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文研究了 $k$-子集族的 sum-intersection 条件（任意 $\ell$ 个不同成员的 pairwise 交集之和至少为 $q$），给出了包含极大族的结构刻画，并由此得到了最大族大小的渐近阶、多个参数范围的精确极值界以及近极值族的稳定性估计，解决了 Katona 和 Wang (2026) 提出的第一个开放阈值。<br/><br/>命中: threshold<br/><br/>Gyula O. H. Katona, Yakov Shubin, Zixuan Yang]]></description>
-    </item>
-    <item>
-      <title>The Bollobás-Eldridge-Catlin conjecture holds asymptotically</title>
-      <link>https://arxiv.org/abs/2612.10346</link>
-      <guid isPermaLink="false">arxiv:2612.10346</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[证明了对于任意 $\varepsilon&gt;0$ 和充分大的 $n$，若两个 $n$ 顶点图 $H$ 和 $F$ 满足 $(\Delta(H)+1)(\Delta(F)+1)\leq(1-\varepsilon)n$，则它们可打包，从而渐近地解决了 Bollobás-Eldridge-Catlin 猜想。<br/><br/>命中: @Hong Liu, @Jaehoon Kim<br/><br/>Jaehoon Kim, Hong Liu]]></description>
-    </item>
-    <item>
-      <title>Forbidden subgraphs for bounded $H$-avoiding chromatic numbers</title>
-      <link>https://arxiv.org/abs/2612.10953</link>
-      <guid isPermaLink="false">arxiv:2612.10953</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[本文刻画了使得 $H$-avoiding chromatic number 在无 $F$ 子图的图类上有界的图 $F$，并证明了列表版本具有相同的刻画，从而回答了 Choi、Kim 和 Park (2019) 的四个问题。<br/><br/>命中: chromatic number<br/><br/>Boram Park, Yoshio Sano]]></description>
     </item>
   </channel>
 </rss>
