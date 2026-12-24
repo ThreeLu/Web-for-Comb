@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23T08:57:29+00:00",
-  "total_days": 142,
-  "total_matched": 1706,
+  "generated": "2026-12-24T09:04:43+00:00",
+  "total_days": 143,
+  "total_matched": 1728,
   "daily": [
     {
       "date": "2026-06-02",
@@ -712,32 +712,37 @@
       "date": "2026-12-23",
       "matched": 29,
       "fetched": 132
+    },
+    {
+      "date": "2026-12-24",
+      "matched": 22,
+      "fetched": 112
     }
   ],
   "keywords": [
     [
       "threshold",
-      410
+      413
     ],
     [
       "chromatic number",
-      210
+      215
     ],
     [
       "Cayley graph",
-      136
+      138
     ],
     [
       "Ramsey number",
-      129
+      130
     ],
     [
       "oriented",
-      123
+      125
     ],
     [
       "extremal graph",
-      114
+      116
     ],
     [
       "random graph",
@@ -745,7 +750,7 @@
     ],
     [
       "transversal",
-      76
+      77
     ],
     [
       "Turán number",
@@ -753,7 +758,7 @@
     ],
     [
       "Hamilton cycle",
-      57
+      59
     ],
     [
       "Latin square",
@@ -761,7 +766,7 @@
     ],
     [
       "oriented graph",
-      47
+      48
     ],
     [
       "treewidth",
@@ -773,7 +778,7 @@
     ],
     [
       "Hamiltonian cycle",
-      35
+      36
     ],
     [
       "Turán problem",
@@ -789,7 +794,11 @@
     ],
     [
       "list coloring",
-      19
+      20
+    ],
+    [
+      "combinatorial design",
+      14
     ],
     [
       "Hamilton path",
@@ -806,10 +815,6 @@
     [
       "diagonal Ramsey",
       14
-    ],
-    [
-      "combinatorial design",
-      13
     ],
     [
       "hitting time",
@@ -836,6 +841,10 @@
       10
     ],
     [
+      "tight Hamilton cycle",
+      9
+    ],
+    [
       "Steiner triple system",
       9
     ],
@@ -845,10 +854,6 @@
     ],
     [
       "regularity lemma",
-      8
-    ],
-    [
-      "tight Hamilton cycle",
       8
     ],
     [
@@ -872,6 +877,10 @@
       6
     ],
     [
+      "rainbow matching",
+      6
+    ],
+    [
       "graph minor",
       5
     ],
@@ -884,7 +893,11 @@
       5
     ],
     [
-      "rainbow matching",
+      "Hamilton decomposition",
+      5
+    ],
+    [
+      "pancyclic",
       5
     ],
     [
@@ -892,15 +905,7 @@
       4
     ],
     [
-      "Hamilton decomposition",
-      4
-    ],
-    [
       "resilience",
-      4
-    ],
-    [
-      "pancyclic",
       4
     ],
     [
