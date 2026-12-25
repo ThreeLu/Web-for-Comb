@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24T09:04:43+00:00",
-  "total_days": 143,
-  "total_matched": 1728,
+  "generated": "2026-12-25T09:16:33+00:00",
+  "total_days": 144,
+  "total_matched": 1748,
   "daily": [
     {
       "date": "2026-06-02",
@@ -717,28 +717,33 @@
       "date": "2026-12-24",
       "matched": 22,
       "fetched": 112
+    },
+    {
+      "date": "2026-12-25",
+      "matched": 20,
+      "fetched": 105
     }
   ],
   "keywords": [
     [
       "threshold",
-      413
+      420
     ],
     [
       "chromatic number",
-      215
+      218
     ],
     [
       "Cayley graph",
-      138
+      139
     ],
     [
       "Ramsey number",
-      130
+      131
     ],
     [
       "oriented",
-      125
+      126
     ],
     [
       "extremal graph",
@@ -746,11 +751,11 @@
     ],
     [
       "random graph",
-      104
+      109
     ],
     [
       "transversal",
-      77
+      78
     ],
     [
       "Turán number",
@@ -758,7 +763,7 @@
     ],
     [
       "Hamilton cycle",
-      59
+      60
     ],
     [
       "Latin square",
@@ -778,7 +783,7 @@
     ],
     [
       "Hamiltonian cycle",
-      36
+      37
     ],
     [
       "Turán problem",
@@ -786,7 +791,7 @@
     ],
     [
       "supersaturation",
-      26
+      27
     ],
     [
       "generalized Turán",
@@ -825,15 +830,15 @@
       11
     ],
     [
+      "bootstrap percolation",
+      11
+    ],
+    [
       "probabilistic method",
       10
     ],
     [
       "additive combinatorics",
-      10
-    ],
-    [
-      "bootstrap percolation",
       10
     ],
     [
