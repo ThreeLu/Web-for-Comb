@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T09:16:33+00:00",
-  "total_days": 144,
-  "total_matched": 1748,
+  "generated": "2026-12-30T09:40:05+00:00",
+  "total_days": 145,
+  "total_matched": 1776,
   "daily": [
     {
       "date": "2026-06-02",
@@ -722,24 +722,29 @@
       "date": "2026-12-25",
       "matched": 20,
       "fetched": 105
+    },
+    {
+      "date": "2026-12-30",
+      "matched": 28,
+      "fetched": 116
     }
   ],
   "keywords": [
     [
       "threshold",
-      420
+      429
     ],
     [
       "chromatic number",
-      218
+      221
     ],
     [
       "Cayley graph",
-      139
+      142
     ],
     [
       "Ramsey number",
-      131
+      135
     ],
     [
       "oriented",
@@ -755,15 +760,15 @@
     ],
     [
       "transversal",
-      78
-    ],
-    [
-      "Turán number",
-      60
+      80
     ],
     [
       "Hamilton cycle",
-      60
+      62
+    ],
+    [
+      "Turán number",
+      61
     ],
     [
       "Latin square",
@@ -775,7 +780,7 @@
     ],
     [
       "treewidth",
-      40
+      43
     ],
     [
       "Hamiltonicity",
@@ -783,11 +788,11 @@
     ],
     [
       "Hamiltonian cycle",
-      37
+      38
     ],
     [
       "Turán problem",
-      32
+      33
     ],
     [
       "supersaturation",
@@ -802,19 +807,19 @@
       20
     ],
     [
+      "Ramsey theory",
+      15
+    ],
+    [
+      "hypergraph container",
+      15
+    ],
+    [
       "combinatorial design",
       14
     ],
     [
       "Hamilton path",
-      14
-    ],
-    [
-      "Ramsey theory",
-      14
-    ],
-    [
-      "hypergraph container",
       14
     ],
     [
@@ -842,15 +847,15 @@
       10
     ],
     [
+      "Steiner triple system",
+      10
+    ],
+    [
       "Lovász local lemma",
       10
     ],
     [
       "tight Hamilton cycle",
-      9
-    ],
-    [
-      "Steiner triple system",
       9
     ],
     [
@@ -867,10 +872,14 @@
     ],
     [
       "multicolour Ramsey",
-      6
+      7
     ],
     [
       "induced Ramsey",
+      6
+    ],
+    [
+      "graph minor",
       6
     ],
     [
@@ -884,10 +893,6 @@
     [
       "rainbow matching",
       6
-    ],
-    [
-      "graph minor",
-      5
     ],
     [
       "Ramsey multiplicity",
