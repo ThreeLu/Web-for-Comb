@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30T09:40:05+00:00",
-  "total_days": 145,
-  "total_matched": 1776,
+  "generated": "2026-12-31T09:40:11+00:00",
+  "total_days": 146,
+  "total_matched": 1795,
   "daily": [
     {
       "date": "2026-06-02",
@@ -727,48 +727,53 @@
       "date": "2026-12-30",
       "matched": 28,
       "fetched": 116
+    },
+    {
+      "date": "2026-12-31",
+      "matched": 19,
+      "fetched": 115
     }
   ],
   "keywords": [
     [
       "threshold",
-      429
+      431
     ],
     [
       "chromatic number",
-      221
+      223
     ],
     [
       "Cayley graph",
-      142
+      144
     ],
     [
       "Ramsey number",
-      135
+      137
     ],
     [
       "oriented",
-      126
+      127
     ],
     [
       "extremal graph",
-      116
+      119
     ],
     [
       "random graph",
-      109
+      110
     ],
     [
       "transversal",
       80
     ],
     [
-      "Hamilton cycle",
+      "Turán number",
       62
     ],
     [
-      "Turán number",
-      61
+      "Hamilton cycle",
+      62
     ],
     [
       "Latin square",
@@ -776,27 +781,27 @@
     ],
     [
       "oriented graph",
-      48
+      49
     ],
     [
       "treewidth",
-      43
+      44
+    ],
+    [
+      "Hamiltonian cycle",
+      39
     ],
     [
       "Hamiltonicity",
       39
     ],
     [
-      "Hamiltonian cycle",
-      38
-    ],
-    [
       "Turán problem",
-      33
+      34
     ],
     [
       "supersaturation",
-      27
+      28
     ],
     [
       "generalized Turán",
@@ -807,6 +812,10 @@
       20
     ],
     [
+      "Hamilton path",
+      15
+    ],
+    [
       "Ramsey theory",
       15
     ],
@@ -815,20 +824,20 @@
       15
     ],
     [
-      "combinatorial design",
-      14
-    ],
-    [
-      "Hamilton path",
-      14
-    ],
-    [
       "diagonal Ramsey",
+      15
+    ],
+    [
+      "combinatorial design",
       14
     ],
     [
       "hitting time",
       13
+    ],
+    [
+      "Steiner triple system",
+      12
     ],
     [
       "block design",
@@ -847,7 +856,7 @@
       10
     ],
     [
-      "Steiner triple system",
+      "extremal combinatorics",
       10
     ],
     [
@@ -867,10 +876,6 @@
       8
     ],
     [
-      "extremal combinatorics",
-      8
-    ],
-    [
       "multicolour Ramsey",
       7
     ],
@@ -887,16 +892,16 @@
       6
     ],
     [
+      "Ramsey multiplicity",
+      6
+    ],
+    [
       "Dirac-type",
       6
     ],
     [
       "rainbow matching",
       6
-    ],
-    [
-      "Ramsey multiplicity",
-      5
     ],
     [
       "graph removal lemma",
@@ -934,7 +939,7 @@
   "authors": [
     [
       "Hong Liu",
-      22
+      23
     ],
     [
       "Benny Sudakov",
