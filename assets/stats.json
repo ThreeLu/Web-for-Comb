@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31T09:40:11+00:00",
-  "total_days": 146,
-  "total_matched": 1795,
+  "generated": "2027-01-01T09:58:27+00:00",
+  "total_days": 147,
+  "total_matched": 1819,
   "daily": [
     {
       "date": "2026-06-02",
@@ -732,64 +732,69 @@
       "date": "2026-12-31",
       "matched": 19,
       "fetched": 115
+    },
+    {
+      "date": "2027-01-01",
+      "matched": 24,
+      "fetched": 148
     }
   ],
   "keywords": [
     [
       "threshold",
-      431
+      433
     ],
     [
       "chromatic number",
-      223
+      226
     ],
     [
       "Cayley graph",
-      144
+      145
     ],
     [
       "Ramsey number",
-      137
+      139
     ],
     [
       "oriented",
-      127
+      133
     ],
     [
       "extremal graph",
-      119
+      121
     ],
     [
       "random graph",
-      110
+      111
     ],
     [
       "transversal",
-      80
+      82
+    ],
+    [
+      "Hamilton cycle",
+      64
     ],
     [
       "Turán number",
       62
     ],
     [
-      "Hamilton cycle",
-      62
-    ],
-    [
       "Latin square",
-      52
+      54
     ],
     [
       "oriented graph",
-      49
+      50
     ],
     [
       "treewidth",
-      44
+      45
     ],
     [
       "Hamiltonian cycle",
-      39
+      40
     ],
     [
       "Hamiltonicity",
@@ -813,7 +818,7 @@
     ],
     [
       "Hamilton path",
-      15
+      16
     ],
     [
       "Ramsey theory",
@@ -840,16 +845,16 @@
       12
     ],
     [
+      "probabilistic method",
+      11
+    ],
+    [
       "block design",
       11
     ],
     [
       "bootstrap percolation",
       11
-    ],
-    [
-      "probabilistic method",
-      10
     ],
     [
       "additive combinatorics",
@@ -880,6 +885,10 @@
       7
     ],
     [
+      "Ramsey multiplicity",
+      7
+    ],
+    [
       "induced Ramsey",
       6
     ],
@@ -889,10 +898,6 @@
     ],
     [
       "book graph",
-      6
-    ],
-    [
-      "Ramsey multiplicity",
       6
     ],
     [
